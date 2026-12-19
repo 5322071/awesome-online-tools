@@ -1047,6 +1047,14 @@
     "featured": false
   },
   {
+    "name": "MailMergeKit",
+    "url": "https://mailmergekit.com/",
+    "description": "Merge a PDF template with Excel or CSV rows in your browser, generating named PDFs in a ZIP, zero uploads.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
