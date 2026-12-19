@@ -2680,5 +2680,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Image Tools",
+    "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
+    "featured": false,
+    "name": "DataHub HEIC to JPG",
+    "pricing": "Free",
+    "url": "https://datahub.ac.cn/tools/heic-to-jpg/"
   }
 ]
