@@ -3,6 +3,10 @@ description: Suggest a tool for the free list (alternative to a pull request)
 title: "Submit: [Tool Name]"
 labels: ["submission"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        ⭐ **Before submitting, please star this repo** — it helps the directory grow and more people discover your tool. Thank you!
   - type: input
     id: name
     attributes:
@@ -51,5 +55,7 @@ body:
     attributes:
       label: Confirmation
       options:
+        - label: I have starred ⭐ this repo
+          required: true
         - label: The tool is live and working, and I am its owner/team or have their permission
           required: true

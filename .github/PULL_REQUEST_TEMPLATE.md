@@ -1,11 +1,14 @@
 ## Add a tool
 
+⭐ **Before submitting, please star this repo** — it helps the directory grow and more people discover your tool. Thank you!
+
 **Tool name:**
 **Tool URL:**
 **Category:**
 **Pricing:** Free / Freemium / Paid
 
 ### Checklist
+- [ ] I have starred ⭐ this repo
 - [ ] I added exactly ONE entry to `_data/tools.json`
 - [ ] The JSON is valid (no trailing commas)
 - [ ] The tool is live and working at this URL right now
