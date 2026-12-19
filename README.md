@@ -319,6 +319,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [PDF to QR Code Generator](https://msdigitalaistudio.blogspot.com/p/pdf-to-qr-code-generator.html) — Create a QR code from a PDF public link free online, choose size and colour, and download the QR code as PNG. _Free_
 - [300KB PDF](https://300kbpdf.com/) — Free browser-based PDF tools to compress to a target size, merge, split, sign, and convert files without uploading them. _Free_
 - [EasyPDFKit](https://easypdfkit.net/en/) — Free browser PDF tools to remove pages, split a PDF by keeping chosen pages, and combine PNG images into one PDF, processed locally without sign-up. _Free_
+- [MailMergeKit](https://mailmergekit.com/) — Merge a PDF template with Excel or CSV rows in your browser, generating named PDFs in a ZIP, zero uploads. _Free_
 
 ### Productivity Tools
 
