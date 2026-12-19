@@ -8,6 +8,22 @@
     "url": "https://devicetoolshed.com/webcam-test/"
   },
   {
+    "name": "IsDownNow",
+    "url": "https://isdownnow.com/",
+    "description": "Check in real time whether 3,226+ websites, cloud providers, social networks, and gaming services are down, with live outage reports and browser tools.",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "CleanIP.cc",
+    "url": "https://cleanip.cc/",
+    "description": "Free read-only network path checker for developers running local CLIs and coding agents: compares browser and terminal egress, IP type, ASN, WebRTC, timezone alignment.",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
@@ -603,6 +619,142 @@
     "featured": false
   },
   {
+    "name": "GenerateAReceipt",
+    "url": "https://generateareceipt.com/",
+    "description": "Free receipt maker with 37 templates for rent, cash, restaurant and contractor payments; no signup, browser-local editing, automatic tax and tip totals.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Acquill Small Business Corporate Tax Calculator",
+    "url": "https://acquill.com/free-tools/corporate-tax-calculator",
+    "description": "Federal and provincial corporate tax for a Canadian-controlled private corporation in any province and year-end, prorating mid-year rate changes, with sources cited.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "NetPayout",
+    "url": "https://www.netpayout.app",
+    "description": "Free calculators showing exact merchant fees and net payouts for Stripe, PayPal, Etsy, eBay, Shopify, TikTok Shop, Amazon FBA and more.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "BakePrice",
+    "url": "https://bakeprice.top/",
+    "description": "Estimate custom cake quotes from ingredient, labor, packaging, and overhead costs, with a target profit margin and a price per serving.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Rent Late Fee Calculator",
+    "url": "https://orbithill.com/tools/rent-late-fee-calculator/",
+    "description": "Free rent late fee calculator for landlords: grace period, flat, percentage or daily fee with a cap, plus a polite rent reminder notice.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Invoice Late Fee Calculator",
+    "url": "https://orbithill.com/tools/invoice-late-fee-calculator/",
+    "description": "Free browser calculator for invoice late fees: days overdue, grace period, flat, monthly or annual rate, plus a reminder email to copy.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "1099 Tax Calculator by State",
+    "url": "https://usafreelancecalculator.com/1099-tax-calculator-by-state.html",
+    "description": "Compare combined federal and state 1099 tax across 22 US locations at the same income, with state-specific rules explained.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "eBay Fee Calculator",
+    "url": "https://feecalculator.us/ebay-fee-calculator/",
+    "description": "Free eBay fee and profit calculator by category and Store tier, with promoted listings, shipping, sales tax and reverse target-profit pricing.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "MasterKey Contractor Bid & Job Margin Calculator",
+    "url": "https://masterkeydigital.github.io/masterkey-tools/?tool=contractor-bid",
+    "description": "Enter hours, burdened labor, materials, subcontractors, contingency and overhead to see total cost, a recommended bid at your target margin and a profit verdict.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "PixelNoteStudio Free Calculators",
+    "url": "https://pixelnotestudio.github.io/seller-delivery-calculators/",
+    "description": "Six free browser calculators for seller fees, delivery fees, VAT, income tax, salary take-home and freelance hourly rates.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Free Invoice & Quote Generator",
+    "url": "https://deepcurrentaiofficial-coder.github.io/invoice-generator/",
+    "description": "Create invoices or quotes in your browser with live totals and tax, then print or save as PDF. No signup, nothing uploaded.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Numecal",
+    "url": "https://numecal.com/",
+    "description": "26 free Spanish calculators for Spain and Mexico: VAT, payroll, dismissal pay, court deadlines and running pace. No signup needed.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "MasterKey Estate & Probate Distribution Estimator",
+    "url": "https://masterkeydigital.github.io/masterkey-tools/?tool=estate-distribution",
+    "description": "Enter probate assets, debts, administration costs and prior advances to see the distributable residue and each heir's share.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "StoreAtlas Returns Policy Lookup",
+    "url": "https://storeatlas.cc/returns",
+    "description": "Look up return windows and fees for 219 online brands, and calculate the last day to send an item back.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "StoreAtlas Official Store Checker",
+    "url": "https://storeatlas.cc/check",
+    "description": "Paste a shop link to check whether its domain matches the brand's verified official store, or looks like a copycat site.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Tokyo Condo Explorer",
+    "url": "https://tokyo-condo-explorer.japandigitalworks.workers.dev/",
+    "description": "Search and filter 1,000 free sample records of 2025 Tokyo condominium transactions by ward, price, area and station, with CSV export.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Paycheck Calculator by State",
+    "url": "https://paycheckcalculatorstates.com/",
+    "description": "Free paycheck and take-home pay calculator for all 50 US states with 2027 federal and state tax, FICA, pre-tax deductions and hourly wage tools.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -844,6 +996,30 @@
     "featured": false
   },
   {
+    "name": "GDPR Gard Policy & Document Generator",
+    "url": "https://gdprgard.eu/docs",
+    "description": "Free browser generator that creates GDPR privacy policies, AI acceptable-use policies, breach notifications and data subject request replies, with no sign-up.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Payment Reminder Email Generator",
+    "url": "https://orbithill.com/tools/payment-reminder-email-generator/",
+    "description": "Free payment reminder email generator with five stages, from upcoming due date to final notice, and three tones; copy the subject and email.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Free CV Generator",
+    "url": "https://free-cv-generator-bd.netlify.app/",
+    "description": "Free resume builder with 200 editable templates, no sign-up or watermark, and print-ready PDF download in minutes.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -956,6 +1132,30 @@
     "featured": false
   },
   {
+    "name": "Keyboard Tester by Agentic Keyboard Guide",
+    "url": "https://www.agentickeyboardguide.com/keyboard-tester",
+    "description": "Check which physical keys reach the browser, test a suspect key and see which combinations register simultaneously.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Toolesh Morse Code Translator",
+    "url": "https://toolesh.com/morse-code-translator/",
+    "description": "Free Morse code translator that converts text to Morse and Morse to text in the browser, with audio playback. No signup, no install.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "SpideyData CSV to JSON Converter",
+    "url": "https://kieapi.com/tools/csv-to-json",
+    "description": "Convert CSV or TSV files into a JSON array of objects in your browser, keeping leading zeros, long order IDs and empty fields as text.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -1050,6 +1250,30 @@
     "name": "MailMergeKit",
     "url": "https://mailmergekit.com/",
     "description": "Merge a PDF template with Excel or CSV rows in your browser, generating named PDFs in a ZIP, zero uploads.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Tattoo Stencil Online",
+    "url": "https://tattoostencilonline.com/",
+    "description": "Generate calibrated A4 and US Letter thermal tattoo stencil PDF sheets from uploaded artwork locally in your browser without signup.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "ZeroInk",
+    "url": "https://zeroink.tidyuse.com/",
+    "description": "Client-side PDF and DOCX physical redaction and metadata sanitizer using local 300 DPI rasterization with zero uploads; 30 pages free.",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "iLovePDF4",
+    "url": "https://ilovepdf4.com",
+    "description": "Free online PDF and image tools that run in your browser: merge, split, compress, convert, edit and sign files with no sign-up, watermarks or limits.",
     "category": "PDF Tools",
     "pricing": "Free",
     "featured": false
@@ -1401,6 +1625,46 @@
     "featured": false
   },
   {
+    "name": "Play Size Comparison",
+    "url": "https://playsizecomparison.com/",
+    "description": "Compare real-world dimensions of 269 objects, equal-area countries, and screen sizes side by side in an interactive browser scale visualizer.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "JournalCompass",
+    "url": "https://journalcompass.com/",
+    "description": "Free bilingual journal search across 43,499 journals with CAS zones, impact factors, review times, APC/OA status and an AI journal matcher. No signup needed.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Grade Calculator",
+    "url": "https://grade.yiwen.loc.cc/",
+    "description": "Work out the final exam score you need, calculate GPA and weighted grades, and convert percentages to letter grades instantly in your browser.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "RadicStep",
+    "url": "https://radicstep.com/",
+    "description": "Simplify numerical square roots, sums, products and fractions with worked steps for algebra practice, with a daily allowance.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "GradeCalculator",
+    "url": "https://gradecalculator.study/",
+    "description": "Calculate your weighted course grade by entering scores and weights for homework, quizzes, exams, and other assignments.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -1744,6 +2008,14 @@
     "name": "Speed Post Lookup",
     "pricing": "Free",
     "url": "https://speedpostlookup.com/"
+  },
+  {
+    "name": "Checked Baggage Allowance Table for Arab Airlines",
+    "url": "https://khasmak.com/en/tools/baggage-allowance/",
+    "description": "Lists checked baggage allowance by fare for 9 Arab airlines, taken from each airline's official page with source link and check date.",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "featured": false
   },
   {
     "category": "Design Tools",
@@ -2291,6 +2563,254 @@
     "featured": false
   },
   {
+    "name": "KoraKit TikTok Shop Margin Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/tiktok-shop-margin-calculator.html",
+    "description": "Shows TikTok Shop net profit per unit after referral fee, affiliate commission, FBT shipping, ad ROAS and refunds, plus break-even ROAS.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Diesel Heater Calculator",
+    "url": "https://testedreport.com/tools/diesel-heater-calculator",
+    "description": "Size a 2, 5 or 8kW diesel heater and estimate fuel use per night and 12V battery needs.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Lawn Slope Calculator",
+    "url": "https://testedreport.com/tools/lawn-slope-calculator",
+    "description": "Convert lawn slope between degrees and percent grade and match robot mowers by their rated slope limits.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "NAS RAID Calculator",
+    "url": "https://testedreport.com/tools/nas-raid-calculator",
+    "description": "Visual two to eight bay planner showing RAID and ZFS RAIDZ usable space in TB and TiB.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "UPS Runtime Calculator",
+    "url": "https://testedreport.com/tools/ups-runtime-calculator",
+    "description": "Estimate UPS runtime by load watts across 600VA to 3000VA lead-acid units versus LiFePO4 backup, with device presets.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "TimesheetTab",
+    "url": "https://timesheettab.com/",
+    "description": "Free timesheet calculator that totals daily and weekly work hours, breaks and overtime pay directly in your browser, no registration.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Coffee-to-Matcha Switch Planner",
+    "url": "https://www.prefecturestea.com/coffee-to-matcha-switch-planner",
+    "description": "Calculates a personalized 21-day caffeine taper from daily coffee to ceremonial matcha, hojicha, or caffeine-free barley tea with .ics calendar export.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Jyotish Observatory",
+    "url": "https://jyotish.tidyuse.com/",
+    "description": "English and Spanish Vedic birth chart calculator computing Rashi, Navamsha, Nakshatra, and Mahadasha via NASA JPL DE421 ephemeris, with optional paid reports.",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "TidyUse",
+    "url": "https://tidyuse.com/",
+    "description": "Ad-free home, garden, and utility calculators for concrete, mulch, roofing, and wallpaper with transparent formulas and no sign-up.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit SaaS Unit Economics & Runway Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/saas-unit-economics-runway-calculator.html",
+    "description": "Calculates ARPA, LTV, LTV:CAC, CAC payback, NRR, Rule of 40, net burn, months of runway and the MRR that breaks even.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Restaurant Food Cost Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/restaurant-food-cost-calculator.html",
+    "description": "Turns pack cost, yield and portion into plate cost, food cost percentage, menu engineering class and the price for a 30% target.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Import Tariff & Landed Cost Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/import-tariff-landed-cost-calculator.html",
+    "description": "Adds freight, insurance, duty, MPF, HMF, brokerage and 3PL intake to FOB, then shows landed cost, FBA margin and tariff shock.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Homebuyer Cash-to-Close Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/homebuyer-cash-to-close-calculator.html",
+    "description": "Calculates cash to close, monthly principal, interest, taxes, insurance and PMI, and when PMI drops off for first-time buyers.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Airbnb Co-Host Payout Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/airbnb-cohost-calculator.html",
+    "description": "Estimates Airbnb monthly gross, the 15.5% host-only fee, co-host commission on gross, payout or net, and owner net. No signup.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "StoreAtlas Landed Cost Calculator",
+    "url": "https://storeatlas.cc/landed-cost-calculator",
+    "description": "Estimate import duty, VAT and fees for cross-border orders to the US, UK, EU, Canada, Australia, Japan and Singapore.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Banquet Table Capacity Calculator",
+    "url": "https://seatingchartplan.com/free-tools/table-capacity-calculator",
+    "description": "Calculate banquet table counts, chair totals, and room spacing for 60-inch rounds, 72-inch rounds, and rectangular tables by guest count.",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "BracketGrader",
+    "url": "https://bracketgrader.com/",
+    "description": "Check your MTG Commander deck against Dec 14, 2026 B1–B5 bracket rules. Instant Game Changers, 12 Fast Mana, MLD, extra turns, and 2-card combo audit.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "LockerCheck",
+    "url": "https://lockerchecker.site/",
+    "description": "Free Fortnite locker value calculator: search a public cosmetic catalog and total recorded single-item V-Bucks prices, no Epic login required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Battery Runtime Calculator",
+    "url": "https://battery.yiwen.loc.cc/",
+    "description": "Calculate how long a 12V battery lasts, convert amp-hours to watt-hours, and size batteries for fridges, CPAP, Starlink and trolling motors.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Elegant Life Calculators",
+    "url": "https://elegantlifeguides.com/calculators/",
+    "description": "Free home, money, health, maths and everyday calculators that run in your browser, with guides, FAQs and downloadable results.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "FiguroTools",
+    "url": "https://figurotools.tech",
+    "description": "Free DIY calculators for paint, flooring, tile, concrete, roofing, gravel, mulch and drywall material estimates.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "CannyKit",
+    "url": "https://www.cannykit.com/",
+    "description": "CannyKit offers 214 free online calculators, unit converters, generators and browser utilities, with worked examples and no registration required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Fuel Calculator AI",
+    "url": "https://fuelcalculatorai.com/",
+    "description": "Free fuel cost calculator for trips: MPG or L/100km, fuel price presets for 40+ countries, two-vehicle comparison and passenger cost splitting.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Restaurant Food Cost & FL Ratio Calculator",
+    "url": "https://growl-ai.com/cost/fl-check",
+    "description": "Free restaurant food-cost and FL-ratio calculator showing cost percentage, gap to target, monthly difference and required menu price instantly.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Calquik",
+    "url": "https://calquik.com",
+    "description": "Free online calculators for finance, health, math and everyday life, each with instant results, formulas, worked examples and clear guides.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Calc3DPrint Filament Cost Calculator",
+    "url": "https://calc3dprint.com/filament-cost-calculator/",
+    "description": "Free browser-based 3D printing filament cost calculator that computes price per gram, price per kilogram, and remaining spool length in meters.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "TableSwift",
+    "url": "https://tableswift.online/",
+    "description": "Free calculators, converters and PDF tools that run locally in your browser with no signup and no file uploads.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "BuildRoost Roof Area & Material Calculator",
+    "url": "https://buildroost.com/tools#roof-material-calculator",
+    "description": "Estimate sloped roof area, roofing squares, and material packages from measured area, pitch, waste allowance, and package coverage without signing in.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "RoofEstimateCalc",
+    "url": "https://roofestimatecalc.com/",
+    "description": "Free browser-local US roofing calculator hub with 20 pitch, shingle, metal, tile, rafter, snow-load, gutter, and contractor PDF estimate tools.",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "RoasTab",
+    "url": "https://roastab.com/",
+    "description": "Seven free browser calculators for break-even ROAS, ACOS, Shopify profit, contribution margin, CAC payback and wholesale pricing, no registration. ",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "CoverCalc Pro",
+    "url": "https://covercalcpro.com/",
+    "description": "Free landscape material calculators for mulch, soil, gravel, pine straw and sod, estimating bags, cubic yards, coverage and material costs.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -2528,6 +3048,38 @@
     "featured": false
   },
   {
+    "name": "Social Booster Up Hashtag Generator",
+    "url": "https://socialboosterup.com/tools/hashtag-generator/",
+    "description": "Generate viral hashtags for TikTok, Instagram and YouTube posts in your browser, free with no sign-up required.",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "StorySaver",
+    "url": "https://storysaver.tech/",
+    "description": "Free browser tool that saves currently live public Instagram Story videos as MP4 and photos as JPG from a pasted link, no login or app.",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Social Booster Up Engagement Rate Calculator",
+    "url": "https://socialboosterup.com/tools/engagement-rate-calculator/",
+    "description": "Calculate engagement rate from followers, average likes and average comments for Instagram, TikTok, YouTube or Facebook posts, free with no sign-up.",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Social Booster Up Shadowban Checker",
+    "url": "https://socialboosterup.com/tools/shadowban-checker/",
+    "description": "Check whether a TikTok, Instagram, YouTube, Facebook or X account may be shadowbanned or reach-limited, free with no password required.",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -2594,6 +3146,30 @@
     "featured": false
   },
   {
+    "name": "Video Transcript & SRT to WebVTT Converter",
+    "url": "https://www.spokesx.com/tools/video-transcript-srt-vtt-converter",
+    "description": "Convert SRT and WebVTT subtitles bidirectionally, shift timestamps, extract indexable HTML5 video transcripts, and plan WCAG 2.2 audio description gaps locally in your browser.",
+    "category": "SEO Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "SpideyData KGR Calculator",
+    "url": "https://kieapi.com/tools/kgr-calculator",
+    "description": "Calculate the Keyword Golden Ratio from Google allintitle results and monthly search volume, looking up a keyword by market or entering your own metrics.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "SpideyData LLMs.txt Generator",
+    "url": "https://kieapi.com/tools/llms-txt-generator",
+    "description": "Build an llms.txt file from your site name, summary and grouped links, preview the Markdown, validate its structure, then copy or download it.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -2629,6 +3205,22 @@
     "name": "PitchShiftLab",
     "url": "https://pitchshiftlab.com/",
     "description": "Free browser-local WebAssembly pitch, key, 432 Hz, and BPM changer with vocal formant protection, A/B loops, and local WAV/MP3 export.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Soundboard Room",
+    "url": "https://soundboardroom.online/",
+    "description": "Free online soundboard with 129 sounds, custom hotkeys and shareable live rooms for tabletop games and calls, no sign-up.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "UMD Online Equalizer",
+    "url": "https://umd.designoasisco.com/audio-equalizer",
+    "description": "Adjust bass, midrange and treble in audio files with fixed-band and ten-band live equalizer modes, preview and comparison, processed locally without uploads.",
     "category": "Audio Tools",
     "pricing": "Free",
     "featured": false
@@ -2696,5 +3288,21 @@
     "name": "DataHub HEIC to JPG",
     "pricing": "Free",
     "url": "https://datahub.ac.cn/tools/heic-to-jpg/"
+  },
+  {
+    "name": "StorageBites Duplicate Photo Finder",
+    "url": "https://storagebites.com/duplicate-photo-finder",
+    "description": "Scan up to 200,000 photos locally in your browser using SHA-256 hashing to find exact duplicates without uploading files.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Tilethread C2C Crochet Letter Chart Maker",
+    "url": "https://tilethread-studio.pages.dev/",
+    "description": "Turn short names into printable C2C crochet charts with written diagonal rows, with an optional desktop upgrade.",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "featured": false
   }
 ]
