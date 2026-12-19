@@ -58,6 +58,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [TurnSeal Photo EXIF & Timestamp Checker](https://turnseal.newideas.cc/tools/photo-exif-checker) — Browser-local photo EXIF inspector checking capture timestamps, camera details, GPS tags and WhatsApp metadata stripping, with zero uploads. _Freemium_
 - [Splitter Picture](https://splitterpicture.com/) — Free client-side image splitter for custom grids, Instagram carousels and multi-page posters, with HEIC support and ZIP export. _Free_
 - [Year in Review Card](https://yearinacard.net/) — Make a 2026 year-in-review card and a 2027 wish card with six optional prompts, edit the illustrations and download PNGs for Stories or social posts. _Free_
+- [DataHub HEIC to JPG](https://datahub.ac.cn/tools/heic-to-jpg/) — Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options. _Free_
 
 ### Finance Tools
 
