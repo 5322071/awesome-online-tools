@@ -68,6 +68,11 @@ A community directory of free online tools submitted by their makers — calcula
 - [ImageToolNest](https://imagetoolnest.com) — Compress and convert images online for free with simple browser-based image tools. _Free_
 - [Carbon Studio](https://carbon.deepfundai.com/) — Create thermal tattoo stencils locally in your browser with zero uploads and multi-page PDF tiling. _Free_
 - [Dilia](https://getdilia.com/) — Browser tools for PDF, images, QR codes, text and dates, processed on your device. _Free_
+- [LighterPics](https://lighterpics.com) — Free in-browser image tools to compress to exact KB targets, resize, crop, convert, rotate and watermark without uploading files or signing up. _Free_
+- [FREPNG Photo Metadata Remover](https://frepng.com/tools/photo-metadata-remover/) — Inspect and remove GPS, camera and date metadata from JPG, PNG and WebP photos locally in your browser, with batch processing. _Free_
+- [FreeAIGenerator.ai](https://freeaigenerator.ai/ai-image-generator/) — Generate one AI image from text free without an account, then sign in for more models and credits. Also trims MP4 clips in the browser. _Freemium_
+- [BeardStyles](https://beardstyles.org/) — Preview selected beard and mustache styles on a selfie to compare possible looks before growing, trimming, or visiting a barber. _Freemium_
+- [Wisharo](https://wisharo.com/greeting-card-maker/) — Create personalised greeting cards free online using ready-made templates, with blessings and wishes for birthdays, anniversaries and other occasions. _Free_
 
 ### Finance Tools
 
@@ -158,6 +163,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Newbizok Tools](https://tools.newbizok.com/en/) — Free money calculators for loans, debt, savings and retirement planning estimates online. _Free_
 - [MarginPine](https://marginpine.com) — Calculate eBay, Etsy and PayPal selling fees to see your real profit margins. _Free_
 - [WapdaBillCheck.pk](https://wapdabillcheck.pk/) — Check WAPDA electricity bills online and download duplicate bills for Pakistani consumers. _Free_
+- [Zakat Calculator](https://imanatlas.com/tools/zakat-calculator/) — Enter gold, silver, cash, business assets and debts to check net wealth against nisab values and calculate 2.5% zakat due. _Free_
+- [Remittance Cost Calculator](https://crossrupee.com/calculators/remittance-cost-calculator/) — Enter a UAE-to-India quote's AED amount, fee and offered rate to see rupees received, exchange-rate margin cost and total send cost. _Free_
 
 ### Developer Tools
 
@@ -183,6 +190,11 @@ A community directory of free online tools submitted by their makers — calcula
 - [WhatsApp Chat Viewer by ToolsOfWeb](https://www.toolsofweb.com/tools/file/whatsapp-chat-viewer) — Open exported WhatsApp chat TXT or ZIP files online for free and read conversations easily. _Free_
 - [ICS Viewer by ToolsOfWeb](https://www.toolsofweb.com/tools/file/ics-viewer) — Open ICS calendar files online for free without importing them into your calendar app. _Free_
 - [tmpio](https://tmpio.com) — Free online tools for developers, quick utilities that run directly in your browser. _Free_
+- [DeviceSolved](https://www.devicesolved.com) — Free browser device tests for microphone, webcam, keyboard, mouse, screen and touchscreen; tests run locally, no signup. _Free_
+- [TechWorthies Mouse Test](https://techworthies.com/mouse-test/) — Free mouse test for all buttons, scroll wheel and double-click chatter detection, plus CPS test modes from 1 to 60 seconds with rank and history. _Free_
+- [TechWorthies Keyboard Ghosting Test](https://techworthies.com/keyboard-ghosting-test/) — Free keyboard ghosting and NKRO test with visual 104-key board, layout options, preset gaming combos, rollover counter and key chatter detection. _Free_
+- [TechWorthies Monitor PPI Calculator](https://techworthies.com/monitor-ppi-calculator/) — Free monitor PPI calculator that works out pixels per inch and dot pitch from screen size and resolution, with sharpness guidance for gaming and work. _Free_
+- [TechWorthies Gamepad Stick Drift Tester](https://techworthies.com/gamepad-tester/) — Free gamepad tester to check analog stick drift, buttons, triggers and dead zones in your browser, with live controller input display and no downloads. _Free_
 
 ### Calculator Tools
 
@@ -204,7 +216,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Calcly](https://calclytools.com) — 62 free calculators for finance, math, health and everyday use, each showing its formula and a worked example, no sign-up needed. _Free_
 - [PercentEase](https://percentease.com/en/) — Free percentage calculator for percentages, percent change, discounts and tips, showing the formula with your numbers. No sign-up. _Free_
 - [Destiny Matrix Calculator](https://freedestinymatrixcalculator.com) — Free destiny matrix chart, compatibility, personal year and karmic tail calculators. Runs in your browser, no sign-up, birth date never leaves your device. _Free_
-- [PakCalcHub](https://pakcalchub.com) — 32 free Pakistan calculators for salary tax, zakat, gold prices, electricity bills, EMI and property, updated for FY 2026-27. _Free_
+- [PakCalcHub](https://pakcalchub.com) — 33 free Pakistan calculators for salary tax, zakat, gold prices, electricity bills, EMI and property, updated for FY 2026-27. _Free_
 - [CalcWorks](https://getcalcworks.com) — 76 free construction calculators for concrete, lumber, paint, tile and fencing, each showing its formula and a worked example. _Free_
 - [SleepCalcPro](https://sleepcalcpro.com) — Free sleep calculator that plans bedtimes and wake-up times around 90-minute sleep cycles, plus nap and sleep debt tools, no sign-up. _Free_
 - [Cubic Yard Calculator](https://cubicyardcalculatortool.com/) — Calculate cubic yards for soil, mulch, gravel and concrete from length, width and depth, with bags, waste allowance and cost. _Free_
@@ -322,6 +334,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [Velora Foods Grams to Cups Converter](https://velorafoods.store/grams-to-cups-converter/) — Convert grams to cups for flour, sugar and other baking ingredients accurately. _Free_
 - [QuickFreeTools](https://quickfreetools.online/) — Collection of free online tools and calculators for everyday tasks, no signup required. _Free_
 - [renoqty](https://renoqty.com) — Home renovation material calculators and shopping lists for estimating quantities and project costs. _Free_
+- [Calc Solver](https://calcsolvepro2027.blogspot.com) — 61 free calculators for money, health, math and everyday life, with instant browser results, formulas and worked examples, no sign-up. _Free_
+- [WhenDateIs](https://whendateis.com/) — Free date calculator for days from today, business days with public holidays for eight countries, age and countdowns, in English, German and Dutch. _Free_
+- [NumberGauge](https://numbergauge.com/) — Free browser-based calculators for automation payback, Zapier, Make, n8n and Pabbly cost, email marketing cost, email list value, SaaS LTV and affiliate profit. _Free_
+- [Calculator For Home.com](https://calculatorforhome.com/) — Free US home improvement calculators for paint, concrete, mulch, flooring and tile, each showing its formula and a worked example. No sign-up. _Free_
 
 ### AI Tools
 
@@ -401,6 +417,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Word Ladder](https://getwordladder.com/) — Play free daily and practice word ladder puzzles, changing one letter at a time. _Free_
 - [Guess the Animal Game](https://guesstheanimalgame.com/) — Guess the mystery animal in a free daily animal guessing game with clues. _Free_
 - [QuizVoyager Printable Quiz Generator](https://quizvoyager.com/tools/printable-quiz-generator/) — Generate printable quizzes for classrooms and study sessions with ready-to-print question sheets. _Free_
+- [Sumzle](https://sumzle.com/) — Play All Ten, Sumzle's daily number puzzle: four digits, every total from 1 to 10, in your browser with no timer. _Free_
+- [Favorite Pokemon](https://favoritepokemon.net) — Pick and share your favorite Pokemon, browse the full Pokedex, and compare stats, types and evolutions in your browser. _Free_
+- [TechWorthies Typing Speed Test](https://techworthies.com/typing-speed-test/) — Free typing speed test with 15 to 300 second modes, punctuation and numbers options, live WPM, accuracy, consistency, missed keys and result history. _Free_
 
 ### PDF Tools
 
@@ -451,6 +470,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [PixApply Water Eject](https://pixapply.com/uygulama/water-eject) — Play a 165 Hz tone through your speaker to help eject trapped water from phones. _Free_
 - [KakobuyDrops Link Converter](https://kakobuydrops.com/tools/link-converter/) — Convert Taobao, Weidian and 1688 product links into links for fifteen shopping agents, free in-browser. _Free_
 - [Pontikus Boatyard](https://pontikus.com/boatyard) — Free online maker tools collection for sea lovers, coastal experts and shoreline businesses. _Free_
+- [Spacebar Clicker Hub](https://spacebarclickerhub.com/) — Free online spacebar speed test with 1 to 60 second runs, presses-per-second scoring, speed ratings and benchmarks, no sign-up. _Free_
 
 ### Travel Tools
 
