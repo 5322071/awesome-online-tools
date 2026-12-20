@@ -851,6 +851,22 @@
     "featured": false
   },
   {
+    "category": "Finance Tools",
+    "description": "Enter gold, silver, cash, business assets and debts to check net wealth against nisab values and calculate 2.5% zakat due.",
+    "featured": false,
+    "name": "Zakat Calculator",
+    "pricing": "Free",
+    "url": "https://imanatlas.com/tools/zakat-calculator/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Enter a UAE-to-India quote's AED amount, fee and offered rate to see rupees received, exchange-rate margin cost and total send cost.",
+    "featured": false,
+    "name": "Remittance Cost Calculator",
+    "pricing": "Free",
+    "url": "https://crossrupee.com/calculators/remittance-cost-calculator/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1322,6 +1338,46 @@
     "category": "Developer Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Free browser device tests for microphone, webcam, keyboard, mouse, screen and touchscreen; tests run locally, no signup.",
+    "featured": false,
+    "name": "DeviceSolved",
+    "pricing": "Free",
+    "url": "https://www.devicesolved.com"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Free mouse test for all buttons, scroll wheel and double-click chatter detection, plus CPS test modes from 1 to 60 seconds with rank and history.",
+    "featured": false,
+    "name": "TechWorthies Mouse Test",
+    "pricing": "Free",
+    "url": "https://techworthies.com/mouse-test/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Free keyboard ghosting and NKRO test with visual 104-key board, layout options, preset gaming combos, rollover counter and key chatter detection.",
+    "featured": false,
+    "name": "TechWorthies Keyboard Ghosting Test",
+    "pricing": "Free",
+    "url": "https://techworthies.com/keyboard-ghosting-test/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Free monitor PPI calculator that works out pixels per inch and dot pitch from screen size and resolution, with sharpness guidance for gaming and work.",
+    "featured": false,
+    "name": "TechWorthies Monitor PPI Calculator",
+    "pricing": "Free",
+    "url": "https://techworthies.com/monitor-ppi-calculator/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Free gamepad tester to check analog stick drift, buttons, triggers and dead zones in your browser, with live controller input display and no downloads.",
+    "featured": false,
+    "name": "TechWorthies Gamepad Stick Drift Tester",
+    "pricing": "Free",
+    "url": "https://techworthies.com/gamepad-tester/"
   },
   {
     "name": "Filenoodle",
@@ -1865,6 +1921,30 @@
     "featured": false
   },
   {
+    "category": "Education Tools",
+    "description": "Play All Ten, Sumzle's daily number puzzle: four digits, every total from 1 to 10, in your browser with no timer.",
+    "featured": false,
+    "name": "Sumzle",
+    "pricing": "Free",
+    "url": "https://sumzle.com/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Pick and share your favorite Pokemon, browse the full Pokedex, and compare stats, types and evolutions in your browser.",
+    "featured": false,
+    "name": "Favorite Pokemon",
+    "pricing": "Free",
+    "url": "https://favoritepokemon.net"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Free typing speed test with 15 to 300 second modes, punctuation and numbers options, live WPM, accuracy, consistency, missed keys and result history.",
+    "featured": false,
+    "name": "TechWorthies Typing Speed Test",
+    "pricing": "Free",
+    "url": "https://techworthies.com/typing-speed-test/"
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -2019,7 +2099,7 @@
   },
   {
     "category": "Calculator Tools",
-    "description": "32 free Pakistan calculators for salary tax, zakat, gold prices, electricity bills, EMI and property, updated for FY 2026-27.",
+    "description": "33 free Pakistan calculators for salary tax, zakat, gold prices, electricity bills, EMI and property, updated for FY 2026-27.",
     "featured": false,
     "name": "PakCalcHub",
     "pricing": "Free",
@@ -3051,6 +3131,38 @@
     "featured": false
   },
   {
+    "category": "Calculator Tools",
+    "description": "61 free calculators for money, health, math and everyday life, with instant browser results, formulas and worked examples, no sign-up.",
+    "featured": false,
+    "name": "Calc Solver",
+    "pricing": "Free",
+    "url": "https://calcsolvepro2027.blogspot.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free date calculator for days from today, business days with public holidays for eight countries, age and countdowns, in English, German and Dutch.",
+    "featured": false,
+    "name": "WhenDateIs",
+    "pricing": "Free",
+    "url": "https://whendateis.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free browser-based calculators for automation payback, Zapier, Make, n8n and Pabbly cost, email marketing cost, email list value, SaaS LTV and affiliate profit.",
+    "featured": false,
+    "name": "NumberGauge",
+    "pricing": "Free",
+    "url": "https://numbergauge.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free US home improvement calculators for paint, concrete, mulch, flooring and tile, each showing its formula and a worked example. No sign-up.",
+    "featured": false,
+    "name": "Calculator For Home.com",
+    "pricing": "Free",
+    "url": "https://calculatorforhome.com/"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -3602,6 +3714,14 @@
     "featured": false
   },
   {
+    "category": "Productivity Tools",
+    "description": "Free online spacebar speed test with 1 to 60 second runs, presses-per-second scoring, speed ratings and benchmarks, no sign-up.",
+    "featured": false,
+    "name": "Spacebar Clicker Hub",
+    "pricing": "Free",
+    "url": "https://spacebarclickerhub.com/"
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -3656,5 +3776,45 @@
     "category": "Image Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "Image Tools",
+    "description": "Free in-browser image tools to compress to exact KB targets, resize, crop, convert, rotate and watermark without uploading files or signing up.",
+    "featured": false,
+    "name": "LighterPics",
+    "pricing": "Free",
+    "url": "https://lighterpics.com"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Inspect and remove GPS, camera and date metadata from JPG, PNG and WebP photos locally in your browser, with batch processing.",
+    "featured": false,
+    "name": "FREPNG Photo Metadata Remover",
+    "pricing": "Free",
+    "url": "https://frepng.com/tools/photo-metadata-remover/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Generate one AI image from text free without an account, then sign in for more models and credits. Also trims MP4 clips in the browser.",
+    "featured": false,
+    "name": "FreeAIGenerator.ai",
+    "pricing": "Freemium",
+    "url": "https://freeaigenerator.ai/ai-image-generator/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Preview selected beard and mustache styles on a selfie to compare possible looks before growing, trimming, or visiting a barber.",
+    "featured": false,
+    "name": "BeardStyles",
+    "pricing": "Freemium",
+    "url": "https://beardstyles.org/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Create personalised greeting cards free online using ready-made templates, with blessings and wishes for birthdays, anniversaries and other occasions.",
+    "featured": false,
+    "name": "Wisharo",
+    "pricing": "Free",
+    "url": "https://wisharo.com/greeting-card-maker/"
   }
 ]
