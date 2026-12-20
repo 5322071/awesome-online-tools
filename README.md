@@ -536,6 +536,10 @@ A community directory of free online tools submitted by their makers — calcula
 ### Hindi Tools
 
 - [SabMuft](https://sabmuft.in/) — Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark. _Free_
+
+### Pets / Animal Care
+
+- [CatSafeCheck Universal Safety Lookup](https://catsafecheck.com/tools/universal-lookup) — Check whether foods, houseplants, essential oils and household products are safe or toxic for cats. _Free_
 <!-- TOOLS-END -->
 
 ## Categories planned
