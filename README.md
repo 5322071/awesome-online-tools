@@ -20,6 +20,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Device Tool Shed Webcam Test](https://devicetoolshed.com/webcam-test/) — Preview your webcam in your browser and verify that the camera works before joining a video call. _Free_
 - [IsDownNow](https://isdownnow.com/) — Check in real time whether 3,226+ websites, cloud providers, social networks, and gaming services are down, with live outage reports and browser tools. _Free_
 - [CleanIP.cc](https://cleanip.cc/) — Free read-only network path checker for developers running local CLIs and coding agents: compares browser and terminal egress, IP type, ASN, WebRTC, timezone alignment. _Free_
+- [tmpip](https://tmpip.com) — Look up IP address information online, including location and network details for any address. _Free_
 
 ### Image Tools
 
@@ -63,6 +64,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [DataHub HEIC to JPG](https://datahub.ac.cn/tools/heic-to-jpg/) — Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options. _Free_
 - [StorageBites Duplicate Photo Finder](https://storagebites.com/duplicate-photo-finder) — Scan up to 200,000 photos locally in your browser using SHA-256 hashing to find exact duplicates without uploading files. _Free_
 - [Tilethread C2C Crochet Letter Chart Maker](https://tilethread-studio.pages.dev/) — Turn short names into printable C2C crochet charts with written diagonal rows, with an optional desktop upgrade. _Freemium_
+- [ShotEasy](https://shoteasy.fun) — Free online photo editor and screenshot tools for quick image edits directly in your browser. _Free_
+- [ImageToolNest](https://imagetoolnest.com) — Compress and convert images online for free with simple browser-based image tools. _Free_
+- [Carbon Studio](https://carbon.deepfundai.com/) — Create thermal tattoo stencils locally in your browser with zero uploads and multi-page PDF tiling. _Free_
+- [Dilia](https://getdilia.com/) — Browser tools for PDF, images, QR codes, text and dates, processed on your device. _Free_
 
 ### Finance Tools
 
@@ -142,6 +147,17 @@ A community directory of free online tools submitted by their makers — calcula
 - [StoreAtlas Official Store Checker](https://storeatlas.cc/check) — Paste a shop link to check whether its domain matches the brand's verified official store, or looks like a copycat site. _Free_
 - [Tokyo Condo Explorer](https://tokyo-condo-explorer.japandigitalworks.workers.dev/) — Search and filter 1,000 free sample records of 2025 Tokyo condominium transactions by ward, price, area and station, with CSV export. _Freemium_
 - [Paycheck Calculator by State](https://paycheckcalculatorstates.com/) — Free paycheck and take-home pay calculator for all 50 US states with 2027 federal and state tax, FICA, pre-tax deductions and hourly wage tools. _Free_
+- [KoraKit LLC vs S-Corp Tax Savings Calculator](https://lewis4800.github.io/feedgrid-mvp/llc-vs-scorp-tax-savings-calculator.html) — Compare LLC and S-Corp taxation, self-employment tax versus payroll tax, QBI deduction and the break-even profit point. _Free_
+- [KoraKit Mortgage Extra Payment & Payoff Calculator](https://lewis4800.github.io/feedgrid-mvp/mortgage-extra-payment-payoff-calculator.html) — Calculate interest saved and your new payoff date when adding extra principal payments to a home mortgage. _Free_
+- [KoraKit Construction Job Cost & Retainage Calculator](https://lewis4800.github.io/feedgrid-mvp/gc-construction-job-cost-retainage-calculator.html) — Estimate construction job costs, retainage withheld, current draw amount and contractor margin for building projects. _Free_
+- [KoraKit Airbnb STR Tax & Depreciation Calculator](https://lewis4800.github.io/feedgrid-mvp/airbnb-str-tax-depreciation-calculator.html) — Model short-term rental taxes and depreciation, comparing cost segregation against standard 27.5-year schedules. _Free_
+- [KoraKit Renovation ROI & Contractor Bid Calculator](https://lewis4800.github.io/feedgrid-mvp/home-renovation-roi-bid-calculator.html) — Estimate home renovation return on investment, contingency budget and contractor bid costs before starting work. _Free_
+- [KoraKit Wedding Budget & Vendor Split Calculator](https://lewis4800.github.io/feedgrid-mvp/wedding-budget-vendor-calculator.html) — Plan a wedding budget by guest count and split costs across vendors for your celebration. _Free_
+- [KoraKit Schedule C Quarterly Tax Calculator](https://lewis4800.github.io/feedgrid-mvp/small-business-quarterly-tax-calculator.html) — Estimate Schedule C quarterly taxes including self-employment tax, QBI deduction and Q1 to Q4 payments. _Free_
+- [KoraKit Debt Snowball & FIRE Calculator](https://lewis4800.github.io/feedgrid-mvp/debt-snowball-avalanche-fire-calculator.html) — Compare debt snowball versus avalanche payoff strategies and calculate your FIRE number, free without signup. _Free_
+- [Newbizok Tools](https://tools.newbizok.com/en/) — Free money calculators for loans, debt, savings and retirement planning estimates online. _Free_
+- [MarginPine](https://marginpine.com) — Calculate eBay, Etsy and PayPal selling fees to see your real profit margins. _Free_
+- [WapdaBillCheck.pk](https://wapdabillcheck.pk/) — Check WAPDA electricity bills online and download duplicate bills for Pakistani consumers. _Free_
 
 ### Developer Tools
 
@@ -163,6 +179,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [Keyboard Tester by Agentic Keyboard Guide](https://www.agentickeyboardguide.com/keyboard-tester) — Check which physical keys reach the browser, test a suspect key and see which combinations register simultaneously. _Free_
 - [Toolesh Morse Code Translator](https://toolesh.com/morse-code-translator/) — Free Morse code translator that converts text to Morse and Morse to text in the browser, with audio playback. No signup, no install. _Free_
 - [SpideyData CSV to JSON Converter](https://kieapi.com/tools/csv-to-json) — Convert CSV or TSV files into a JSON array of objects in your browser, keeping leading zeros, long order IDs and empty fields as text. _Free_
+- [IAP Screenshot Check](https://iapscreenshot.com/) — Check App Store in-app purchase review screenshots against requirements before submitting your app. _Free_
+- [WhatsApp Chat Viewer by ToolsOfWeb](https://www.toolsofweb.com/tools/file/whatsapp-chat-viewer) — Open exported WhatsApp chat TXT or ZIP files online for free and read conversations easily. _Free_
+- [ICS Viewer by ToolsOfWeb](https://www.toolsofweb.com/tools/file/ics-viewer) — Open ICS calendar files online for free without importing them into your calendar app. _Free_
+- [tmpio](https://tmpio.com) — Free online tools for developers, quick utilities that run directly in your browser. _Free_
 
 ### Calculator Tools
 
@@ -202,7 +222,6 @@ A community directory of free online tools submitted by their makers — calcula
 - [EverydayToolz](https://everydaytoolz.com) — 130+ free online calculators, converters and PDF tools including mortgage, paycheck, GPA and BMI, running instantly in browser without sign-up. _Free_
 - [GLPKit](https://glpkit.com/) — Free GLP-1 calculators for protein, cost and weight loss, plus guides from FDA labels. No sign-up, runs in the browser. _Free_
 - [PanotiTools](https://www.panotitools.com/) — 63 free online calculators, PDF tools, converters and downloaders for finance, health, construction and everyday tasks, no sign-up required. _Free_
-- [CalcDigi](https://www.calcdigi.com/) — CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up. _Free_
 - [SQCalculator](https://sqcalculator.com/) — Free square footage calculator for rooms, floors and walls, with flooring, carpet, tile, paint and concrete material estimates and waste allowance. _Free_
 - [CalcKit](https://calckitpro.com/) — CalcKit offers free browser-based calculators and tools for math, finance, health, dates and unit conversions, with guides explaining each result. _Free_
 - [Age Calculator Bangladesh](https://agecalculator.yec.org.bd) — Free exact-age calculator in English and Bengali that also lists Bangladesh age limits for BCS, NID, voting and driving licences. _Free_
@@ -297,12 +316,19 @@ A community directory of free online tools submitted by their makers — calcula
 - [RoofEstimateCalc](https://roofestimatecalc.com/) — Free browser-local US roofing calculator hub with 20 pitch, shingle, metal, tile, rafter, snow-load, gutter, and contractor PDF estimate tools. _Freemium_
 - [RoasTab](https://roastab.com/) — Seven free browser calculators for break-even ROAS, ACOS, Shopify profit, contribution margin, CAC payback and wholesale pricing, no registration.  _Free_
 - [CoverCalc Pro](https://covercalcpro.com/) — Free landscape material calculators for mulch, soil, gravel, pine straw and sod, estimating bags, cubic yards, coverage and material costs. _Free_
+- [CalcSpotlight](https://www.calcspotlight.com/) — Free online calculators for money and health topics, covering everyday financial and wellness estimates. _Free_
+- [Sumkit](https://sumkit.online/) — Free online calculators and unit converters for everyday math, finance and measurement conversions. _Free_
+- [One-Rep Max Calculator (1RM)](https://fitdealsarabia.com/en/tools/one-rep-max-calculator/) — Estimate your one-rep max using Epley, Brzycki and Lombardi formulas with kilogram examples. _Free_
+- [Velora Foods Grams to Cups Converter](https://velorafoods.store/grams-to-cups-converter/) — Convert grams to cups for flour, sugar and other baking ingredients accurately. _Free_
+- [QuickFreeTools](https://quickfreetools.online/) — Collection of free online tools and calculators for everyday tasks, no signup required. _Free_
+- [renoqty](https://renoqty.com) — Home renovation material calculators and shopping lists for estimating quantities and project costs. _Free_
 
 ### AI Tools
 
 - [AIHuntList](https://aihuntlist.com/) — Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall. _Free_
 - [AI Gift Radar](https://aigiftradar.com/) — Audit popular gifts against maker terms for required subscriptions, renewal billing, cloud brick risk and household recording before buying. _Free_
 - [AI3DMesh](https://ai3dmesh.com) — Turn photos or text prompts into watertight STL, GLB and OBJ 3D models, with free local relief builder and paid cloud generation. _Freemium_
+- [PixApply YouTube Summarizer](https://pixapply.com/uygulama/youtube-summarizer) — Summarize YouTube videos for free in your browser, no signup needed to get a quick overview. _Free_
 
 ### Writing Tools
 
@@ -330,6 +356,10 @@ A community directory of free online tools submitted by their makers — calcula
 - [GDPR Gard Policy & Document Generator](https://gdprgard.eu/docs) — Free browser generator that creates GDPR privacy policies, AI acceptable-use policies, breach notifications and data subject request replies, with no sign-up. _Free_
 - [Payment Reminder Email Generator](https://orbithill.com/tools/payment-reminder-email-generator/) — Free payment reminder email generator with five stages, from upcoming due date to final notice, and three tones; copy the subject and email. _Free_
 - [Free CV Generator](https://free-cv-generator-bd.netlify.app/) — Free resume builder with 200 editable templates, no sign-up or watermark, and print-ready PDF download in minutes. _Free_
+- [PicToText](https://pictotext.store) — Convert images to text with free private OCR that runs online without uploading your files. _Free_
+- [LocRank Taiwan Wording Checker](https://locrank.com/checker/) — Flags mainland China wording and simplified leftovers in Traditional Chinese copy, showing Taiwan wording fixes instantly. _Freemium_
+- [Modjoy Hotel CV Builder](https://modjoy.xyz/cv-builder) — Build hotel industry CVs free with ATS-friendly templates and PDF download for job applications. _Free_
+- [CleanAIText](https://cleanaitext.org/) — Clean AI-generated text by removing hidden characters and unwanted formatting from your content. _Free_
 
 ### Education Tools
 
@@ -368,6 +398,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [Grade Calculator](https://grade.yiwen.loc.cc/) — Work out the final exam score you need, calculate GPA and weighted grades, and convert percentages to letter grades instantly in your browser. _Free_
 - [RadicStep](https://radicstep.com/) — Simplify numerical square roots, sums, products and fractions with worked steps for algebra practice, with a daily allowance. _Free_
 - [GradeCalculator](https://gradecalculator.study/) — Calculate your weighted course grade by entering scores and weights for homework, quizzes, exams, and other assignments. _Free_
+- [Word Ladder](https://getwordladder.com/) — Play free daily and practice word ladder puzzles, changing one letter at a time. _Free_
+- [Guess the Animal Game](https://guesstheanimalgame.com/) — Guess the mystery animal in a free daily animal guessing game with clues. _Free_
+- [QuizVoyager Printable Quiz Generator](https://quizvoyager.com/tools/printable-quiz-generator/) — Generate printable quizzes for classrooms and study sessions with ready-to-print question sheets. _Free_
 
 ### PDF Tools
 
@@ -386,6 +419,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Tattoo Stencil Online](https://tattoostencilonline.com/) — Generate calibrated A4 and US Letter thermal tattoo stencil PDF sheets from uploaded artwork locally in your browser without signup. _Free_
 - [ZeroInk](https://zeroink.tidyuse.com/) — Client-side PDF and DOCX physical redaction and metadata sanitizer using local 300 DPI rasterization with zero uploads; 30 pages free. _Freemium_
 - [iLovePDF4](https://ilovepdf4.com) — Free online PDF and image tools that run in your browser: merge, split, compress, convert, edit and sign files with no sign-up, watermarks or limits. _Free_
+- [LabelTrim Pro](https://labeltrim.deepfundai.com/) — Crop 4x6 thermal shipping labels with SKU notes and pick lists, processed locally with zero uploads. _Freemium_
 
 ### Productivity Tools
 
@@ -414,6 +448,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [KixConvert](https://kixconvert.com/) — Convert MP4 to MP3, compress video, make GIFs, trim and rotate video in your browser; files are never uploaded. _Free_
 - [Nextrays](https://nextrays.com/) — 320+ free browser-based online tools with no sign-up, including a CV maker and logo maker, from Faisalabad, Pakistan. _Free_
 - [ToolNest](https://toolnestpoint.blogspot.com/) — Free browser tools including percentage, BMI, mortgage and GPA calculators, image compressor, QR generator and word counter. No sign-up. _Free_
+- [PixApply Water Eject](https://pixapply.com/uygulama/water-eject) — Play a 165 Hz tone through your speaker to help eject trapped water from phones. _Free_
+- [KakobuyDrops Link Converter](https://kakobuydrops.com/tools/link-converter/) — Convert Taobao, Weidian and 1688 product links into links for fifteen shopping agents, free in-browser. _Free_
+- [Pontikus Boatyard](https://pontikus.com/boatyard) — Free online maker tools collection for sea lovers, coastal experts and shoreline businesses. _Free_
 
 ### Travel Tools
 
@@ -445,6 +482,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Video Transcript & SRT to WebVTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) — Convert SRT and WebVTT subtitles bidirectionally, shift timestamps, extract indexable HTML5 video transcripts, and plan WCAG 2.2 audio description gaps locally in your browser. _Freemium_
 - [SpideyData KGR Calculator](https://kieapi.com/tools/kgr-calculator) — Calculate the Keyword Golden Ratio from Google allintitle results and monthly search volume, looking up a keyword by market or entering your own metrics. _Free_
 - [SpideyData LLMs.txt Generator](https://kieapi.com/tools/llms-txt-generator) — Build an llms.txt file from your site name, summary and grouped links, preview the Markdown, validate its structure, then copy or download it. _Free_
+- [LaunchQA Pre-Launch Website Check](https://launchqa.io/tools/pre-launch-website-check) — Run a free pre-launch website checklist covering common issues before your site goes live. _Free_
+- [LaunchQA Noindex Checker](https://launchqa.io/tools/noindex-checker) — Check pages for noindex tags and canonical problems that block search engine indexing. _Free_
 
 ### Social Media Tools
 
@@ -458,6 +497,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [StorySaver](https://storysaver.tech/) — Free browser tool that saves currently live public Instagram Story videos as MP4 and photos as JPG from a pasted link, no login or app. _Free_
 - [Social Booster Up Engagement Rate Calculator](https://socialboosterup.com/tools/engagement-rate-calculator/) — Calculate engagement rate from followers, average likes and average comments for Instagram, TikTok, YouTube or Facebook posts, free with no sign-up. _Free_
 - [Social Booster Up Shadowban Checker](https://socialboosterup.com/tools/shadowban-checker/) — Check whether a TikTok, Instagram, YouTube, Facebook or X account may be shadowbanned or reach-limited, free with no password required. _Free_
+- [KoraKit YouTube RPM & Sponsorship Calculator](https://lewis4800.github.io/feedgrid-mvp/youtube-rpm-creator-profit-calculator.html) — Estimate YouTube AdSense RPM, sponsorship income, taxes and break-even views for creator channels. _Free_
+- [aiclip](https://clippingaifree.com/) — Turn long videos into vertical 9:16 clips free in your browser, no login or watermark. _Free_
 
 ### Audio Tools
 
@@ -468,6 +509,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [PitchShiftLab](https://pitchshiftlab.com/) — Free browser-local WebAssembly pitch, key, 432 Hz, and BPM changer with vocal formant protection, A/B loops, and local WAV/MP3 export. _Free_
 - [Soundboard Room](https://soundboardroom.online/) — Free online soundboard with 129 sounds, custom hotkeys and shareable live rooms for tabletop games and calls, no sign-up. _Free_
 - [UMD Online Equalizer](https://umd.designoasisco.com/audio-equalizer) — Adjust bass, midrange and treble in audio files with fixed-band and ten-band live equalizer modes, preview and comparison, processed locally without uploads. _Free_
+- [PixApply Mosquito Repellent](https://pixapply.com/uygulama/mosquito-repellent) — Play ultrasonic sound in your browser intended to repel mosquitoes, free with no signup required. _Free_
+- [PixApply Schumann Resonance](https://pixapply.com/uygulama/schumann) — Listen to a live 7.83 Hz Schumann resonance tone generated free in your browser. _Free_
+- [PixApply Sleep Sounds](https://pixapply.com/uygulama/sleep-sounds) — Free sleep sounds and white noise played in your browser to help you relax and sleep. _Free_
 
 ### Hindi Tools
 
