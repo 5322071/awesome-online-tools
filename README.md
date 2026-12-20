@@ -339,6 +339,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [WhenDateIs](https://whendateis.com/) — Free date calculator for days from today, business days with public holidays for eight countries, age and countdowns, in English, German and Dutch. _Free_
 - [NumberGauge](https://numbergauge.com/) — Free browser-based calculators for automation payback, Zapier, Make, n8n and Pabbly cost, email marketing cost, email list value, SaaS LTV and affiliate profit. _Free_
 - [Calculator For Home.com](https://calculatorforhome.com/) — Free US home improvement calculators for paint, concrete, mulch, flooring and tile, each showing its formula and a worked example. No sign-up. _Free_
+- [Cookie6 Tools](https://tools.cookie6.com) — Free browser toolbox with QR generator, image compression, PDF tools, Hong Kong tax and leave planners. _Free_
 
 ### AI Tools
 
