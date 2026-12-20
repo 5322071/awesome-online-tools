@@ -867,6 +867,14 @@
     "url": "https://crossrupee.com/calculators/remittance-cost-calculator/"
   },
   {
+    "category": "Finance Tools",
+    "description": "Rank medical claim denials by recoverable dollars and deadline so small clinics work highest-value lines first.",
+    "featured": false,
+    "name": "Denial Triage Calculator — BillToFlow",
+    "pricing": "Free",
+    "url": "https://billtoflow.com/tools/denial-triage-calculator/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
