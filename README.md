@@ -165,6 +165,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [WapdaBillCheck.pk](https://wapdabillcheck.pk/) — Check WAPDA electricity bills online and download duplicate bills for Pakistani consumers. _Free_
 - [Zakat Calculator](https://imanatlas.com/tools/zakat-calculator/) — Enter gold, silver, cash, business assets and debts to check net wealth against nisab values and calculate 2.5% zakat due. _Free_
 - [Remittance Cost Calculator](https://crossrupee.com/calculators/remittance-cost-calculator/) — Enter a UAE-to-India quote's AED amount, fee and offered rate to see rupees received, exchange-rate margin cost and total send cost. _Free_
+- [Denial Triage Calculator — BillToFlow](https://billtoflow.com/tools/denial-triage-calculator/) — Rank medical claim denials by recoverable dollars and deadline so small clinics work highest-value lines first. _Free_
 
 ### Developer Tools
 
