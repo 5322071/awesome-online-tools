@@ -24,6 +24,14 @@
     "featured": false
   },
   {
+    "name": "tmpip",
+    "url": "https://tmpip.com",
+    "description": "Look up IP address information online, including location and network details for any address.",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
@@ -755,6 +763,94 @@
     "featured": false
   },
   {
+    "name": "KoraKit LLC vs S-Corp Tax Savings Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/llc-vs-scorp-tax-savings-calculator.html",
+    "description": "Compare LLC and S-Corp taxation, self-employment tax versus payroll tax, QBI deduction and the break-even profit point.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Mortgage Extra Payment & Payoff Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/mortgage-extra-payment-payoff-calculator.html",
+    "description": "Calculate interest saved and your new payoff date when adding extra principal payments to a home mortgage.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Construction Job Cost & Retainage Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/gc-construction-job-cost-retainage-calculator.html",
+    "description": "Estimate construction job costs, retainage withheld, current draw amount and contractor margin for building projects.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Airbnb STR Tax & Depreciation Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/airbnb-str-tax-depreciation-calculator.html",
+    "description": "Model short-term rental taxes and depreciation, comparing cost segregation against standard 27.5-year schedules.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Renovation ROI & Contractor Bid Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/home-renovation-roi-bid-calculator.html",
+    "description": "Estimate home renovation return on investment, contingency budget and contractor bid costs before starting work.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Wedding Budget & Vendor Split Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/wedding-budget-vendor-calculator.html",
+    "description": "Plan a wedding budget by guest count and split costs across vendors for your celebration.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Schedule C Quarterly Tax Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/small-business-quarterly-tax-calculator.html",
+    "description": "Estimate Schedule C quarterly taxes including self-employment tax, QBI deduction and Q1 to Q4 payments.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KoraKit Debt Snowball & FIRE Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/debt-snowball-avalanche-fire-calculator.html",
+    "description": "Compare debt snowball versus avalanche payoff strategies and calculate your FIRE number, free without signup.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Newbizok Tools",
+    "url": "https://tools.newbizok.com/en/",
+    "description": "Free money calculators for loans, debt, savings and retirement planning estimates online.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "MarginPine",
+    "url": "https://marginpine.com",
+    "description": "Calculate eBay, Etsy and PayPal selling fees to see your real profit margins.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "WapdaBillCheck.pk",
+    "url": "https://wapdabillcheck.pk/",
+    "description": "Check WAPDA electricity bills online and download duplicate bills for Pakistani consumers.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -825,6 +921,14 @@
     "name": "AI3DMesh",
     "pricing": "Freemium",
     "url": "https://ai3dmesh.com"
+  },
+  {
+    "name": "PixApply YouTube Summarizer",
+    "url": "https://pixapply.com/uygulama/youtube-summarizer",
+    "description": "Summarize YouTube videos for free in your browser, no signup needed to get a quick overview.",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "featured": false
   },
   {
     "category": "Writing Tools",
@@ -1020,6 +1124,38 @@
     "featured": false
   },
   {
+    "name": "PicToText",
+    "url": "https://pictotext.store",
+    "description": "Convert images to text with free private OCR that runs online without uploading your files.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "LocRank Taiwan Wording Checker",
+    "url": "https://locrank.com/checker/",
+    "description": "Flags mainland China wording and simplified leftovers in Traditional Chinese copy, showing Taiwan wording fixes instantly.",
+    "category": "Writing Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "Modjoy Hotel CV Builder",
+    "url": "https://modjoy.xyz/cv-builder",
+    "description": "Build hotel industry CVs free with ATS-friendly templates and PDF download for job applications.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "CleanAIText",
+    "url": "https://cleanaitext.org/",
+    "description": "Clean AI-generated text by removing hidden characters and unwanted formatting from your content.",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -1156,6 +1292,38 @@
     "featured": false
   },
   {
+    "name": "IAP Screenshot Check",
+    "url": "https://iapscreenshot.com/",
+    "description": "Check App Store in-app purchase review screenshots against requirements before submitting your app.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "WhatsApp Chat Viewer by ToolsOfWeb",
+    "url": "https://www.toolsofweb.com/tools/file/whatsapp-chat-viewer",
+    "description": "Open exported WhatsApp chat TXT or ZIP files online for free and read conversations easily.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "ICS Viewer by ToolsOfWeb",
+    "url": "https://www.toolsofweb.com/tools/file/ics-viewer",
+    "description": "Open ICS calendar files online for free without importing them into your calendar app.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "tmpio",
+    "url": "https://tmpio.com",
+    "description": "Free online tools for developers, quick utilities that run directly in your browser.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -1276,6 +1444,14 @@
     "description": "Free online PDF and image tools that run in your browser: merge, split, compress, convert, edit and sign files with no sign-up, watermarks or limits.",
     "category": "PDF Tools",
     "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "LabelTrim Pro",
+    "url": "https://labeltrim.deepfundai.com/",
+    "description": "Crop 4x6 thermal shipping labels with SKU notes and pick lists, processed locally with zero uploads.",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
     "featured": false
   },
   {
@@ -1665,6 +1841,30 @@
     "featured": false
   },
   {
+    "name": "Word Ladder",
+    "url": "https://getwordladder.com/",
+    "description": "Play free daily and practice word ladder puzzles, changing one letter at a time.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Guess the Animal Game",
+    "url": "https://guesstheanimalgame.com/",
+    "description": "Guess the mystery animal in a free daily animal guessing game with clues.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "QuizVoyager Printable Quiz Generator",
+    "url": "https://quizvoyager.com/tools/printable-quiz-generator/",
+    "description": "Generate printable quizzes for classrooms and study sessions with ready-to-print question sheets.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -2040,14 +2240,6 @@
     "name": "PanotiTools",
     "pricing": "Free",
     "url": "https://www.panotitools.com/"
-  },
-  {
-    "category": "Calculator Tools",
-    "description": "CalcDigi is a free set of 325 online calculators for health, finance, math and daily life. No ads, no sign up.",
-    "featured": false,
-    "name": "CalcDigi",
-    "pricing": "Free",
-    "url": "https://www.calcdigi.com/"
   },
   {
     "category": "Calculator Tools",
@@ -2811,6 +3003,54 @@
     "featured": false
   },
   {
+    "name": "CalcSpotlight",
+    "url": "https://www.calcspotlight.com/",
+    "description": "Free online calculators for money and health topics, covering everyday financial and wellness estimates.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Sumkit",
+    "url": "https://sumkit.online/",
+    "description": "Free online calculators and unit converters for everyday math, finance and measurement conversions.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "One-Rep Max Calculator (1RM)",
+    "url": "https://fitdealsarabia.com/en/tools/one-rep-max-calculator/",
+    "description": "Estimate your one-rep max using Epley, Brzycki and Lombardi formulas with kilogram examples.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Velora Foods Grams to Cups Converter",
+    "url": "https://velorafoods.store/grams-to-cups-converter/",
+    "description": "Convert grams to cups for flour, sugar and other baking ingredients accurately.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "QuickFreeTools",
+    "url": "https://quickfreetools.online/",
+    "description": "Collection of free online tools and calculators for everyday tasks, no signup required.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "renoqty",
+    "url": "https://renoqty.com",
+    "description": "Home renovation material calculators and shopping lists for estimating quantities and project costs.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -3080,6 +3320,22 @@
     "featured": false
   },
   {
+    "name": "KoraKit YouTube RPM & Sponsorship Calculator",
+    "url": "https://lewis4800.github.io/feedgrid-mvp/youtube-rpm-creator-profit-calculator.html",
+    "description": "Estimate YouTube AdSense RPM, sponsorship income, taxes and break-even views for creator channels.",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "aiclip",
+    "url": "https://clippingaifree.com/",
+    "description": "Turn long videos into vertical 9:16 clips free in your browser, no login or watermark.",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -3170,6 +3426,22 @@
     "featured": false
   },
   {
+    "name": "LaunchQA Pre-Launch Website Check",
+    "url": "https://launchqa.io/tools/pre-launch-website-check",
+    "description": "Run a free pre-launch website checklist covering common issues before your site goes live.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "LaunchQA Noindex Checker",
+    "url": "https://launchqa.io/tools/noindex-checker",
+    "description": "Check pages for noindex tags and canonical problems that block search engine indexing.",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Audio Tools",
     "description": "Compare 14 keyboard sounds for free in your browser, with separate paid Windows and Mac apps available after a three-day trial.",
     "featured": false,
@@ -3221,6 +3493,30 @@
     "name": "UMD Online Equalizer",
     "url": "https://umd.designoasisco.com/audio-equalizer",
     "description": "Adjust bass, midrange and treble in audio files with fixed-band and ten-band live equalizer modes, preview and comparison, processed locally without uploads.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "PixApply Mosquito Repellent",
+    "url": "https://pixapply.com/uygulama/mosquito-repellent",
+    "description": "Play ultrasonic sound in your browser intended to repel mosquitoes, free with no signup required.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "PixApply Schumann Resonance",
+    "url": "https://pixapply.com/uygulama/schumann",
+    "description": "Listen to a live 7.83 Hz Schumann resonance tone generated free in your browser.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "PixApply Sleep Sounds",
+    "url": "https://pixapply.com/uygulama/sleep-sounds",
+    "description": "Free sleep sounds and white noise played in your browser to help you relax and sleep.",
     "category": "Audio Tools",
     "pricing": "Free",
     "featured": false
@@ -3282,6 +3578,30 @@
     "featured": false
   },
   {
+    "name": "PixApply Water Eject",
+    "url": "https://pixapply.com/uygulama/water-eject",
+    "description": "Play a 165 Hz tone through your speaker to help eject trapped water from phones.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "KakobuyDrops Link Converter",
+    "url": "https://kakobuydrops.com/tools/link-converter/",
+    "description": "Convert Taobao, Weidian and 1688 product links into links for fifteen shopping agents, free in-browser.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Pontikus Boatyard",
+    "url": "https://pontikus.com/boatyard",
+    "description": "Free online maker tools collection for sea lovers, coastal experts and shoreline businesses.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -3303,6 +3623,38 @@
     "description": "Turn short names into printable C2C crochet charts with written diagonal rows, with an optional desktop upgrade.",
     "category": "Image Tools",
     "pricing": "Freemium",
+    "featured": false
+  },
+  {
+    "name": "ShotEasy",
+    "url": "https://shoteasy.fun",
+    "description": "Free online photo editor and screenshot tools for quick image edits directly in your browser.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "ImageToolNest",
+    "url": "https://imagetoolnest.com",
+    "description": "Compress and convert images online for free with simple browser-based image tools.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Carbon Studio",
+    "url": "https://carbon.deepfundai.com/",
+    "description": "Create thermal tattoo stencils locally in your browser with zero uploads and multi-page PDF tiling.",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Dilia",
+    "url": "https://getdilia.com/",
+    "description": "Browser tools for PDF, images, QR codes, text and dates, processed on your device.",
+    "category": "Image Tools",
+    "pricing": "Free",
     "featured": false
   }
 ]
