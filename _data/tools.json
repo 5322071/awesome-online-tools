@@ -3171,6 +3171,14 @@
     "url": "https://calculatorforhome.com/"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Free browser toolbox with QR generator, image compression, PDF tools, Hong Kong tax and leave planners.",
+    "featured": false,
+    "name": "Cookie6 Tools",
+    "pricing": "Free",
+    "url": "https://tools.cookie6.com"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
