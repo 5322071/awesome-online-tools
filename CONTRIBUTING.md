@@ -31,7 +31,7 @@ Thanks for submitting! One merged pull request lists your tool in **both** place
 }
 ```
 
-Valid categories: `Network Tools`, `TikTok Tools`, `Image Tools`, `SEO Tools`, `Finance Tools`, `Developer Tools`, `Hindi Tools`, `Exam Tools` (new category? Say so in the PR).
+Valid categories: `Network Tools`, `Image Tools`, `Finance Tools`, `Developer Tools`, `Calculator Tools`, `AI Tools`, `Writing Tools`, `Education Tools`, `PDF Tools`, `Productivity Tools`, `Travel Tools`, `Design Tools`, `SEO Tools`, `Social Media Tools`, `Audio Tools`, `Hindi Tools`, `Pets / Animal Care` (new category? Say so in the PR).
 
 3. Keep the JSON valid (trailing commas break it — check with any JSON validator).
 4. Open the PR using the PR template. Title: `Add: <Tool Name>`.
