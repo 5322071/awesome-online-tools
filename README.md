@@ -21,6 +21,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [IsDownNow](https://isdownnow.com/) — Check in real time whether 3,226+ websites, cloud providers, social networks, and gaming services are down, with live outage reports and browser tools. _Free_
 - [CleanIP.cc](https://cleanip.cc/) — Free read-only network path checker for developers running local CLIs and coding agents: compares browser and terminal egress, IP type, ASN, WebRTC, timezone alignment. _Free_
 - [tmpip](https://tmpip.com) — Look up IP address information online, including location and network details for any address. _Free_
+- [NetworkHaven](https://www.getnetworkhaven.com) — Free network tools for IP and DNS lookup, subnet calculation, SSL checks, HTTP headers, speed tests and routing diagnostics. _Free_
 
 ### Image Tools
 
@@ -73,6 +74,12 @@ A community directory of free online tools submitted by their makers — calcula
 - [FreeAIGenerator.ai](https://freeaigenerator.ai/ai-image-generator/) — Generate one AI image from text free without an account, then sign in for more models and credits. Also trims MP4 clips in the browser. _Freemium_
 - [BeardStyles](https://beardstyles.org/) — Preview selected beard and mustache styles on a selfie to compare possible looks before growing, trimming, or visiting a barber. _Freemium_
 - [Wisharo](https://wisharo.com/greeting-card-maker/) — Create personalised greeting cards free online using ready-made templates, with blessings and wishes for birthdays, anniversaries and other occasions. _Free_
+- [GetResizer](https://getresizer.com/) — Resize, compress to exact KB targets, convert and crop images in the browser; files never leave the device and no signup is required. _Free_
+- [Video to Live Photo Converter](https://livephotopro.com/video-to-live-photo) — Convert MOV, MKV, AVI, WebM, MP4, or GIF files into Apple Live Photos locally in your browser without uploading. _Free_
+- [StudioBatch Pro](https://www.studiobatchpro.com) — Batch-edit up to fifty photos free in your browser with lighting fixes, crop, format conversion, green-screen cleanup, and ZIP export. _Freemium_
+- [ImageHaven](https://www.getimagehaven.com) — Free browser image tools to compress, resize, crop, convert and inspect images, including target-size compression and EXIF viewing. _Free_
+- [SJTools Image Resizer](https://sjtools.pro/tools/image-resizer) — Resize a photo to exact pixel dimensions and choose whether to fit the whole image or crop it to fill the frame. _Free_
+- [Get Grid Maker](https://getgridmaker.com/) — Add an adjustable drawing grid to a reference photo, match it to your paper size and margins, then export as PNG. _Free_
 
 ### Finance Tools
 
@@ -166,6 +173,14 @@ A community directory of free online tools submitted by their makers — calcula
 - [Zakat Calculator](https://imanatlas.com/tools/zakat-calculator/) — Enter gold, silver, cash, business assets and debts to check net wealth against nisab values and calculate 2.5% zakat due. _Free_
 - [Remittance Cost Calculator](https://crossrupee.com/calculators/remittance-cost-calculator/) — Enter a UAE-to-India quote's AED amount, fee and offered rate to see rupees received, exchange-rate margin cost and total send cost. _Free_
 - [Denial Triage Calculator — BillToFlow](https://billtoflow.com/tools/denial-triage-calculator/) — Rank medical claim denials by recoverable dollars and deadline so small clinics work highest-value lines first. _Free_
+- [MarginBarn](https://marginbarn.online/) — Free Etsy fee, profit and pricing calculators for online sellers, with 61-country payment rates, guides and a spreadsheet template. No sign-up. _Free_
+- [Monster Calculator Mortgage Calculator](https://monstercalculator.org/tools/mortgage-calculator.html) — Free mortgage calculator showing monthly payment, total interest and amortization for any home loan, with taxes and insurance fields, instantly in your browser. _Free_
+- [Hourly to Salary Calculator](https://veloapply.com/hourly-to-salary-calculator) — Convert an hourly wage to annual, monthly, biweekly and weekly gross pay, with hours and overtime options included. _Free_
+- [Crypto Trade Deck](https://cryptotradedeck.com/) — Calculate how much Bitcoin you could buy back after selling, including trading fees, and find your break-even rebuy price. _Free_
+- [Rent Receipt Generator](https://buildreceipt.com/rent-receipt) — Create printable PDF rent receipts with tenant, landlord, property, rental period, and payment details, saved locally without sign-up. _Free_
+- [AmendSheet](https://apps.newideas.cc/amendsheet/) — Track contractor change orders, revised contract price, and schedule impact, then export a printable US Letter summary PDF without sign-up. _Free_
+- [BusinessHaven](https://www.getbusinesshaven.com) — Free browser business tools for invoices, quotes, receipts, profit margins, payroll estimates, sales tax and everyday operations calculations. _Free_
+- [Council Tax Band Checker](https://counciltaxbandchecker.com/) — Free UK council tax checker showing 2026/27 band rates, monthly bills and household discounts across 350 councils in England, Scotland and Wales. _Free_
 
 ### Developer Tools
 
@@ -196,6 +211,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [TechWorthies Keyboard Ghosting Test](https://techworthies.com/keyboard-ghosting-test/) — Free keyboard ghosting and NKRO test with visual 104-key board, layout options, preset gaming combos, rollover counter and key chatter detection. _Free_
 - [TechWorthies Monitor PPI Calculator](https://techworthies.com/monitor-ppi-calculator/) — Free monitor PPI calculator that works out pixels per inch and dot pitch from screen size and resolution, with sharpness guidance for gaming and work. _Free_
 - [TechWorthies Gamepad Stick Drift Tester](https://techworthies.com/gamepad-tester/) — Free gamepad tester to check analog stick drift, buttons, triggers and dead zones in your browser, with live controller input display and no downloads. _Free_
+- [FeuTex](https://feutex.com/) — Free browser tools for cleaning data, converting files and calculating values, with REST and MCP access for developers. _Free_
+- [AuditSeal Accessibility Statement Generator](https://auditseal.newideas.cc/tools/eaa-accessibility-statement-generator/) — Browser-local generator for EU EAA, German BFSG and French RGAA accessibility statements, outputting semantic HTML and Markdown without signup. _Free_
+- [Subtitle Converter by ToolsOfWeb](https://www.toolsofweb.com/tools/file/subtitle-converter) — In-browser subtitle converter for SRT, VTT, ASS/SSA and SBV files, with timing shift, frame-rate resync, overlap fixes and no uploads. _Free_
 
 ### Calculator Tools
 
@@ -340,6 +358,14 @@ A community directory of free online tools submitted by their makers — calcula
 - [NumberGauge](https://numbergauge.com/) — Free browser-based calculators for automation payback, Zapier, Make, n8n and Pabbly cost, email marketing cost, email list value, SaaS LTV and affiliate profit. _Free_
 - [Calculator For Home.com](https://calculatorforhome.com/) — Free US home improvement calculators for paint, concrete, mulch, flooring and tile, each showing its formula and a worked example. No sign-up. _Free_
 - [Cookie6 Tools](https://tools.cookie6.com) — Free browser toolbox with QR generator, image compression, PDF tools, Hong Kong tax and leave planners. _Free_
+- [Notice Period Calculator](https://veloapply.com/notice-period-calculator) — Work out your last working day from your resignation date and notice period, with calendar and working days left. _Free_
+- [SteelFlow Cutting Optimizer](https://ultratechai.net/steelflow/cutting-optimizer/) — Paste a steel bar cut list with bar length and saw kerf to get bars needed, cutting plan and offcuts. _Free_
+- [HomeCostCalcPro](https://homecostcalcpro.com) — Free home cost calculators for drywall, paint, flooring, tile, concrete, roofing, HVAC, and kitchen and bathroom remodel estimates. _Free_
+- [CalculatorHaven](https://www.getcalculatorhaven.com) — Free browser calculators for math, algebra, geometry, science, finance, health and construction, including percentage, fraction, ratio and graphing tools. _Free_
+- [ConvertHaven](https://www.getconverthaven.com) — Free browser converters for length, weight, temperature, volume, currency, data, colors, coordinates and common file formats. _Free_
+- [Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/) — Thirty-eight free pricing, profit, tax and invoice calculators for US service businesses, showing cost breakdowns, floor prices and suggested quotes. _Free_
+- [CalculatorsBlast](https://calculatorsblast.com/) — Free online calculators covering health, fitness, education, dates, finance and everyday maths, each with worked examples and explanations, no sign-up required. _Free_
+- [PizzaCalculator.online](https://pizzacalculator.online/) — Free pizza calculators for party quantities, size and value comparison, dough weights, pan pizza, calories and delivery tips, without sign-up. _Free_
 
 ### AI Tools
 
@@ -378,6 +404,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [LocRank Taiwan Wording Checker](https://locrank.com/checker/) — Flags mainland China wording and simplified leftovers in Traditional Chinese copy, showing Taiwan wording fixes instantly. _Freemium_
 - [Modjoy Hotel CV Builder](https://modjoy.xyz/cv-builder) — Build hotel industry CVs free with ATS-friendly templates and PDF download for job applications. _Free_
 - [CleanAIText](https://cleanaitext.org/) — Clean AI-generated text by removing hidden characters and unwanted formatting from your content. _Free_
+- [Follow-Up Email Generator](https://veloapply.com/follow-up-email-generator) — Write a polite follow-up email after applying or interviewing. Pick your situation, add details, copy the ready message. _Free_
+- [Kitbly Plagiarism Checker](https://kitbly.com/plagiarism-checker) — Paste text or upload DOCX, PDF or TXT files to get an originality score with highlighted matching sentences and cited web sources. _Freemium_
 
 ### Education Tools
 
@@ -422,6 +450,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Sumzle](https://sumzle.com/) — Play All Ten, Sumzle's daily number puzzle: four digits, every total from 1 to 10, in your browser with no timer. _Free_
 - [Favorite Pokemon](https://favoritepokemon.net) — Pick and share your favorite Pokemon, browse the full Pokedex, and compare stats, types and evolutions in your browser. _Free_
 - [TechWorthies Typing Speed Test](https://techworthies.com/typing-speed-test/) — Free typing speed test with 15 to 300 second modes, punctuation and numbers options, live WPM, accuracy, consistency, missed keys and result history. _Free_
+- [SkillXM (LianXueBao)](https://skillxm.cn/) — Chinese-language primary-school tools for math worksheets, calligraphy practice sheets, dictation, and printable exercises, with limited free daily PDF exports. _Freemium_
 
 ### PDF Tools
 
@@ -441,6 +470,9 @@ A community directory of free online tools submitted by their makers — calcula
 - [ZeroInk](https://zeroink.tidyuse.com/) — Client-side PDF and DOCX physical redaction and metadata sanitizer using local 300 DPI rasterization with zero uploads; 30 pages free. _Freemium_
 - [iLovePDF4](https://ilovepdf4.com) — Free online PDF and image tools that run in your browser: merge, split, compress, convert, edit and sign files with no sign-up, watermarks or limits. _Free_
 - [LabelTrim Pro](https://labeltrim.deepfundai.com/) — Crop 4x6 thermal shipping labels with SKU notes and pick lists, processed locally with zero uploads. _Freemium_
+- [PDFHaven](https://www.getpdfhaven.com) — Browser-based PDF studio with forty-seven tools to merge, split, convert, edit, compress, sign, and protect PDFs locally without uploading files. _Free_
+- [SJTools PDF Merger](https://sjtools.pro/tools/pdf-merger) — Combine two or more PDF files into one document in your chosen order using a public browser upload workflow. _Free_
+- [PDFHANA](https://pdfhana.com/en/) — Browser-based PDF tools to merge, split, compress, convert and edit files, including Korean HWP and HWPX document support, without sign-up. _Free_
 
 ### Productivity Tools
 
@@ -473,6 +505,14 @@ A community directory of free online tools submitted by their makers — calcula
 - [KakobuyDrops Link Converter](https://kakobuydrops.com/tools/link-converter/) — Convert Taobao, Weidian and 1688 product links into links for fifteen shopping agents, free in-browser. _Free_
 - [Pontikus Boatyard](https://pontikus.com/boatyard) — Free online maker tools collection for sea lovers, coastal experts and shoreline businesses. _Free_
 - [Spacebar Clicker Hub](https://spacebarclickerhub.com/) — Free online spacebar speed test with 1 to 60 second runs, presses-per-second scoring, speed ratings and benchmarks, no sign-up. _Free_
+- [Hyde Timer](https://hydesoftware.com) — Free online focus timer with short and long breaks and a task list. Opens straight into the timer, no sign-up needed. _Freemium_
+- [PPT Compressor](https://aippt.org/compress-ppt) — Compress PPT and PPTX files in your browser by re-encoding oversized images, with no upload, account, watermark, or usage cap. _Free_
+- [BreezyWheel](https://yesornowheel.fun/spin-the-wheel/) — Enter names or choices and spin a customizable wheel to pick one at random, with no signup required. _Free_
+- [Soccer Subs](https://apps.newideas.cc/soccer-subs/) — Build fair youth soccer substitution rotations for 5v5 to 11v11 matches, with equal playing time, goalkeeper rotation, and printable PDF lineups. _Free_
+- [ToolsHaven](https://www.gettoolshaven.com) — Searchable hub linking free browser tools for images, PDFs, calculators, converters, network checks, business paperwork, and casual games without an account. _Free_
+- [ShopDataFix Shopify CSV Validator](https://shopdatafix.com/shopify-csv-validator/) — Validate Shopify product CSV files in your browser for missing fields, duplicate SKUs and broken rows with a free report. _Free_
+- [RunLumi Web Apps](https://runlumi.app/webapps) — Free client-side browser utilities across PDF, image, audio, video, text and developer categories, running locally with no uploads or sign-up required. _Free_
+- [Trencada](https://trencada.com/tools/) — Collection of over 450 free browser tools for PDF, image, video, text, calculator and developer tasks, usable without creating an account. _Free_
 
 ### Travel Tools
 
@@ -506,6 +546,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [SpideyData LLMs.txt Generator](https://kieapi.com/tools/llms-txt-generator) — Build an llms.txt file from your site name, summary and grouped links, preview the Markdown, validate its structure, then copy or download it. _Free_
 - [LaunchQA Pre-Launch Website Check](https://launchqa.io/tools/pre-launch-website-check) — Run a free pre-launch website checklist covering common issues before your site goes live. _Free_
 - [LaunchQA Noindex Checker](https://launchqa.io/tools/noindex-checker) — Check pages for noindex tags and canonical problems that block search engine indexing. _Free_
+- [Number Nest Word Counter](https://numbernest.site/tools/word-counter.html) — Free word counter with character, sentence and reading-time counts plus keyword density for writers and SEO checks, instantly in your browser, no signup. _Free_
+- [Free Website Analyzer](https://craftedworkspaceai.com/website-analyzer) — Rules-based scan of up to three public pages showing unanswered customer questions and contact gaps, without signup or scores. _Free_
 
 ### Social Media Tools
 
@@ -521,6 +563,8 @@ A community directory of free online tools submitted by their makers — calcula
 - [Social Booster Up Shadowban Checker](https://socialboosterup.com/tools/shadowban-checker/) — Check whether a TikTok, Instagram, YouTube, Facebook or X account may be shadowbanned or reach-limited, free with no password required. _Free_
 - [KoraKit YouTube RPM & Sponsorship Calculator](https://lewis4800.github.io/feedgrid-mvp/youtube-rpm-creator-profit-calculator.html) — Estimate YouTube AdSense RPM, sponsorship income, taxes and break-even views for creator channels. _Free_
 - [aiclip](https://clippingaifree.com/) — Turn long videos into vertical 9:16 clips free in your browser, no login or watermark. _Free_
+- [Facebook Video Downloader](https://fbvideodown.net/) — Paste a public Facebook video or Reel link to download it in SD, HD, 1080p or 4K, without login. _Free_
+- [Free Google Review QR Code Maker](https://craftedworkspaceai.com/free-google-review-qr-code) — Make a printable Google review QR counter card in your browser, with no signup, uploads, review gating or incentives. _Free_
 
 ### Audio Tools
 
