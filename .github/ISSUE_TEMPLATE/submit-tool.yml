@@ -25,13 +25,21 @@ body:
       label: Category
       options:
         - Network Tools
-        - TikTok Tools
         - Image Tools
-        - SEO Tools
         - Finance Tools
         - Developer Tools
+        - Calculator Tools
+        - AI Tools
+        - Writing Tools
+        - Education Tools
+        - PDF Tools
+        - Productivity Tools
+        - Travel Tools
+        - Design Tools
+        - SEO Tools
+        - Social Media Tools
+        - Audio Tools
         - Hindi Tools
-        - Exam Tools
         - Pets / Animal Care
     validations:
       required: true

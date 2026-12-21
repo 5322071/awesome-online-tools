@@ -32,6 +32,14 @@
     "featured": false
   },
   {
+    "category": "Network Tools",
+    "description": "Free network tools for IP and DNS lookup, subnet calculation, SSL checks, HTTP headers, speed tests and routing diagnostics.",
+    "featured": false,
+    "name": "NetworkHaven",
+    "pricing": "Free",
+    "url": "https://www.getnetworkhaven.com"
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
@@ -875,6 +883,70 @@
     "url": "https://billtoflow.com/tools/denial-triage-calculator/"
   },
   {
+    "category": "Finance Tools",
+    "description": "Free Etsy fee, profit and pricing calculators for online sellers, with 61-country payment rates, guides and a spreadsheet template. No sign-up.",
+    "featured": false,
+    "name": "MarginBarn",
+    "pricing": "Free",
+    "url": "https://marginbarn.online/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free mortgage calculator showing monthly payment, total interest and amortization for any home loan, with taxes and insurance fields, instantly in your browser.",
+    "featured": false,
+    "name": "Monster Calculator Mortgage Calculator",
+    "pricing": "Free",
+    "url": "https://monstercalculator.org/tools/mortgage-calculator.html"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Convert an hourly wage to annual, monthly, biweekly and weekly gross pay, with hours and overtime options included.",
+    "featured": false,
+    "name": "Hourly to Salary Calculator",
+    "pricing": "Free",
+    "url": "https://veloapply.com/hourly-to-salary-calculator"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Calculate how much Bitcoin you could buy back after selling, including trading fees, and find your break-even rebuy price.",
+    "featured": false,
+    "name": "Crypto Trade Deck",
+    "pricing": "Free",
+    "url": "https://cryptotradedeck.com/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Create printable PDF rent receipts with tenant, landlord, property, rental period, and payment details, saved locally without sign-up.",
+    "featured": false,
+    "name": "Rent Receipt Generator",
+    "pricing": "Free",
+    "url": "https://buildreceipt.com/rent-receipt"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Track contractor change orders, revised contract price, and schedule impact, then export a printable US Letter summary PDF without sign-up.",
+    "featured": false,
+    "name": "AmendSheet",
+    "pricing": "Free",
+    "url": "https://apps.newideas.cc/amendsheet/"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free browser business tools for invoices, quotes, receipts, profit margins, payroll estimates, sales tax and everyday operations calculations.",
+    "featured": false,
+    "name": "BusinessHaven",
+    "pricing": "Free",
+    "url": "https://www.getbusinesshaven.com"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "Free UK council tax checker showing 2026/27 band rates, monthly bills and household discounts across 350 councils in England, Scotland and Wales.",
+    "featured": false,
+    "name": "Council Tax Band Checker",
+    "pricing": "Free",
+    "url": "https://counciltaxbandchecker.com/"
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1180,6 +1252,22 @@
     "featured": false
   },
   {
+    "category": "Writing Tools",
+    "description": "Write a polite follow-up email after applying or interviewing. Pick your situation, add details, copy the ready message.",
+    "featured": false,
+    "name": "Follow-Up Email Generator",
+    "pricing": "Free",
+    "url": "https://veloapply.com/follow-up-email-generator"
+  },
+  {
+    "category": "Writing Tools",
+    "description": "Paste text or upload DOCX, PDF or TXT files to get an originality score with highlighted matching sentences and cited web sources.",
+    "featured": false,
+    "name": "Kitbly Plagiarism Checker",
+    "pricing": "Freemium",
+    "url": "https://kitbly.com/plagiarism-checker"
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -1388,6 +1476,30 @@
     "url": "https://techworthies.com/gamepad-tester/"
   },
   {
+    "category": "Developer Tools",
+    "description": "Free browser tools for cleaning data, converting files and calculating values, with REST and MCP access for developers.",
+    "featured": false,
+    "name": "FeuTex",
+    "pricing": "Free",
+    "url": "https://feutex.com/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "Browser-local generator for EU EAA, German BFSG and French RGAA accessibility statements, outputting semantic HTML and Markdown without signup.",
+    "featured": false,
+    "name": "AuditSeal Accessibility Statement Generator",
+    "pricing": "Free",
+    "url": "https://auditseal.newideas.cc/tools/eaa-accessibility-statement-generator/"
+  },
+  {
+    "category": "Developer Tools",
+    "description": "In-browser subtitle converter for SRT, VTT, ASS/SSA and SBV files, with timing shift, frame-rate resync, overlap fixes and no uploads.",
+    "featured": false,
+    "name": "Subtitle Converter by ToolsOfWeb",
+    "pricing": "Free",
+    "url": "https://www.toolsofweb.com/tools/file/subtitle-converter"
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -1517,6 +1629,30 @@
     "category": "PDF Tools",
     "pricing": "Freemium",
     "featured": false
+  },
+  {
+    "category": "PDF Tools",
+    "description": "Browser-based PDF studio with forty-seven tools to merge, split, convert, edit, compress, sign, and protect PDFs locally without uploading files.",
+    "featured": false,
+    "name": "PDFHaven",
+    "pricing": "Free",
+    "url": "https://www.getpdfhaven.com"
+  },
+  {
+    "category": "PDF Tools",
+    "description": "Combine two or more PDF files into one document in your chosen order using a public browser upload workflow.",
+    "featured": false,
+    "name": "SJTools PDF Merger",
+    "pricing": "Free",
+    "url": "https://sjtools.pro/tools/pdf-merger"
+  },
+  {
+    "category": "PDF Tools",
+    "description": "Browser-based PDF tools to merge, split, compress, convert and edit files, including Korean HWP and HWPX document support, without sign-up.",
+    "featured": false,
+    "name": "PDFHANA",
+    "pricing": "Free",
+    "url": "https://pdfhana.com/en/"
   },
   {
     "category": "Calculator Tools",
@@ -1951,6 +2087,14 @@
     "name": "TechWorthies Typing Speed Test",
     "pricing": "Free",
     "url": "https://techworthies.com/typing-speed-test/"
+  },
+  {
+    "category": "Education Tools",
+    "description": "Chinese-language primary-school tools for math worksheets, calligraphy practice sheets, dictation, and printable exercises, with limited free daily PDF exports.",
+    "featured": false,
+    "name": "SkillXM (LianXueBao)",
+    "pricing": "Freemium",
+    "url": "https://skillxm.cn/"
   },
   {
     "category": "Productivity Tools",
@@ -3179,6 +3323,70 @@
     "url": "https://tools.cookie6.com"
   },
   {
+    "category": "Calculator Tools",
+    "description": "Work out your last working day from your resignation date and notice period, with calendar and working days left.",
+    "featured": false,
+    "name": "Notice Period Calculator",
+    "pricing": "Free",
+    "url": "https://veloapply.com/notice-period-calculator"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Paste a steel bar cut list with bar length and saw kerf to get bars needed, cutting plan and offcuts.",
+    "featured": false,
+    "name": "SteelFlow Cutting Optimizer",
+    "pricing": "Free",
+    "url": "https://ultratechai.net/steelflow/cutting-optimizer/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free home cost calculators for drywall, paint, flooring, tile, concrete, roofing, HVAC, and kitchen and bathroom remodel estimates.",
+    "featured": false,
+    "name": "HomeCostCalcPro",
+    "pricing": "Free",
+    "url": "https://homecostcalcpro.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free browser calculators for math, algebra, geometry, science, finance, health and construction, including percentage, fraction, ratio and graphing tools.",
+    "featured": false,
+    "name": "CalculatorHaven",
+    "pricing": "Free",
+    "url": "https://www.getcalculatorhaven.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free browser converters for length, weight, temperature, volume, currency, data, colors, coordinates and common file formats.",
+    "featured": false,
+    "name": "ConvertHaven",
+    "pricing": "Free",
+    "url": "https://www.getconverthaven.com"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Thirty-eight free pricing, profit, tax and invoice calculators for US service businesses, showing cost breakdowns, floor prices and suggested quotes.",
+    "featured": false,
+    "name": "Small Biz Pricing Tools",
+    "pricing": "Free",
+    "url": "https://dotorymook-studio.github.io/small-biz-pricing-tools/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free online calculators covering health, fitness, education, dates, finance and everyday maths, each with worked examples and explanations, no sign-up required.",
+    "featured": false,
+    "name": "CalculatorsBlast",
+    "pricing": "Free",
+    "url": "https://calculatorsblast.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Free pizza calculators for party quantities, size and value comparison, dough weights, pan pizza, calories and delivery tips, without sign-up.",
+    "featured": false,
+    "name": "PizzaCalculator.online",
+    "pricing": "Free",
+    "url": "https://pizzacalculator.online/"
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -3464,6 +3672,22 @@
     "featured": false
   },
   {
+    "category": "Social Media Tools",
+    "description": "Paste a public Facebook video or Reel link to download it in SD, HD, 1080p or 4K, without login.",
+    "featured": false,
+    "name": "Facebook Video Downloader",
+    "pricing": "Free",
+    "url": "https://fbvideodown.net/"
+  },
+  {
+    "category": "Social Media Tools",
+    "description": "Make a printable Google review QR counter card in your browser, with no signup, uploads, review gating or incentives.",
+    "featured": false,
+    "name": "Free Google Review QR Code Maker",
+    "pricing": "Free",
+    "url": "https://craftedworkspaceai.com/free-google-review-qr-code"
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -3568,6 +3792,22 @@
     "category": "SEO Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "category": "SEO Tools",
+    "description": "Free word counter with character, sentence and reading-time counts plus keyword density for writers and SEO checks, instantly in your browser, no signup.",
+    "featured": false,
+    "name": "Number Nest Word Counter",
+    "pricing": "Free",
+    "url": "https://numbernest.site/tools/word-counter.html"
+  },
+  {
+    "category": "SEO Tools",
+    "description": "Rules-based scan of up to three public pages showing unanswered customer questions and contact gaps, without signup or scores.",
+    "featured": false,
+    "name": "Free Website Analyzer",
+    "pricing": "Free",
+    "url": "https://craftedworkspaceai.com/website-analyzer"
   },
   {
     "category": "Audio Tools",
@@ -3738,6 +3978,70 @@
     "url": "https://spacebarclickerhub.com/"
   },
   {
+    "category": "Productivity Tools",
+    "description": "Free online focus timer with short and long breaks and a task list. Opens straight into the timer, no sign-up needed.",
+    "featured": false,
+    "name": "Hyde Timer",
+    "pricing": "Freemium",
+    "url": "https://hydesoftware.com"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Compress PPT and PPTX files in your browser by re-encoding oversized images, with no upload, account, watermark, or usage cap.",
+    "featured": false,
+    "name": "PPT Compressor",
+    "pricing": "Free",
+    "url": "https://aippt.org/compress-ppt"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Enter names or choices and spin a customizable wheel to pick one at random, with no signup required.",
+    "featured": false,
+    "name": "BreezyWheel",
+    "pricing": "Free",
+    "url": "https://yesornowheel.fun/spin-the-wheel/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Build fair youth soccer substitution rotations for 5v5 to 11v11 matches, with equal playing time, goalkeeper rotation, and printable PDF lineups.",
+    "featured": false,
+    "name": "Soccer Subs",
+    "pricing": "Free",
+    "url": "https://apps.newideas.cc/soccer-subs/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Searchable hub linking free browser tools for images, PDFs, calculators, converters, network checks, business paperwork, and casual games without an account.",
+    "featured": false,
+    "name": "ToolsHaven",
+    "pricing": "Free",
+    "url": "https://www.gettoolshaven.com"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Validate Shopify product CSV files in your browser for missing fields, duplicate SKUs and broken rows with a free report.",
+    "featured": false,
+    "name": "ShopDataFix Shopify CSV Validator",
+    "pricing": "Free",
+    "url": "https://shopdatafix.com/shopify-csv-validator/"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Free client-side browser utilities across PDF, image, audio, video, text and developer categories, running locally with no uploads or sign-up required.",
+    "featured": false,
+    "name": "RunLumi Web Apps",
+    "pricing": "Free",
+    "url": "https://runlumi.app/webapps"
+  },
+  {
+    "category": "Productivity Tools",
+    "description": "Collection of over 450 free browser tools for PDF, image, video, text, calculator and developer tasks, usable without creating an account.",
+    "featured": false,
+    "name": "Trencada",
+    "pricing": "Free",
+    "url": "https://trencada.com/tools/"
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -3832,6 +4136,54 @@
     "name": "Wisharo",
     "pricing": "Free",
     "url": "https://wisharo.com/greeting-card-maker/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Resize, compress to exact KB targets, convert and crop images in the browser; files never leave the device and no signup is required.",
+    "featured": false,
+    "name": "GetResizer",
+    "pricing": "Free",
+    "url": "https://getresizer.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Convert MOV, MKV, AVI, WebM, MP4, or GIF files into Apple Live Photos locally in your browser without uploading.",
+    "featured": false,
+    "name": "Video to Live Photo Converter",
+    "pricing": "Free",
+    "url": "https://livephotopro.com/video-to-live-photo"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Batch-edit up to fifty photos free in your browser with lighting fixes, crop, format conversion, green-screen cleanup, and ZIP export.",
+    "featured": false,
+    "name": "StudioBatch Pro",
+    "pricing": "Freemium",
+    "url": "https://www.studiobatchpro.com"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Free browser image tools to compress, resize, crop, convert and inspect images, including target-size compression and EXIF viewing.",
+    "featured": false,
+    "name": "ImageHaven",
+    "pricing": "Free",
+    "url": "https://www.getimagehaven.com"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Resize a photo to exact pixel dimensions and choose whether to fit the whole image or crop it to fill the frame.",
+    "featured": false,
+    "name": "SJTools Image Resizer",
+    "pricing": "Free",
+    "url": "https://sjtools.pro/tools/image-resizer"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Add an adjustable drawing grid to a reference photo, match it to your paper size and margins, then export as PNG.",
+    "featured": false,
+    "name": "Get Grid Maker",
+    "pricing": "Free",
+    "url": "https://getgridmaker.com/"
   },
   {
     "category": "Pets / Animal Care",
