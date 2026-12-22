@@ -369,6 +369,7 @@ A community directory of free online tools submitted by their makers — calcula
 
 ### AI Tools
 
+- [SelfieForge](https://selfieforge.com/) — AI professional headshot and profile picture generator from a single selfie with 3 free daily watermarked previews and optional one-time HD packs (no subscription).
 - [AIHuntList](https://aihuntlist.com/) — Free AI tool discovery platform. Browse AI tools by category, tag and use case, with editor-reviewed listings, accurate category fit and no paywall. _Free_
 - [AI Gift Radar](https://aigiftradar.com/) — Audit popular gifts against maker terms for required subscriptions, renewal billing, cloud brick risk and household recording before buying. _Free_
 - [AI3DMesh](https://ai3dmesh.com) — Turn photos or text prompts into watertight STL, GLB and OBJ 3D models, with free local relief builder and paid cloud generation. _Freemium_
