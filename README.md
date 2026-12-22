@@ -25,6 +25,7 @@ A community directory of free online tools submitted by their makers — calcula
 
 ### Image Tools
 
+- [Picslimly](https://picslimly.com/) — Free browser-based image compressor (JPEG, PNG, WebP, SVG), target-KB reducer, batch ZIP tool, and local box/brush watermark remover with zero server uploads.
 - [Tesla Wrap Gallery](https://teslawrap.io/design) — Free gallery and designer for Tesla Paint Shop wraps, with 6,000+ designs for Model 3, Model Y and Cybertruck, browser preview and model-matched PNG export. _Free_
 - [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) — Compress JPG, PNG and WebP photos locally in your browser and compare the original and compressed file sizes. _Free_
 - [ResizeImage.dev](https://resizeimage.dev/) — Resize images by exact pixels, percentage or social media preset in your browser, with crop and live zoom preview, and no file uploads. _Free_
