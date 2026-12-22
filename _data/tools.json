@@ -947,6 +947,70 @@
     "url": "https://counciltaxbandchecker.com/"
   },
   {
+    "name": "TrueHold Liquidation Price Calculator",
+    "url": "https://www.truehold.xyz/calculators/liquidation-price",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Shows where a leveraged crypto perp position gets liquidated from entry price, leverage and maintenance margin, with versions for Hyperliquid, Lighter, Binance and Bybit.",
+    "featured": false
+  },
+  {
+    "name": "Bitpont Transfer Tracker",
+    "url": "https://www.bitpont.com/track/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Track a cross-chain transfer using a public transaction ID and compare reported fees with the amounts sent and received.",
+    "featured": false
+  },
+  {
+    "name": "Mortgage Recast Calculator",
+    "url": "https://borroweredge.com/how-to-lower-your-mortgage-payment/#ec-recast",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free online calculator that shows the new monthly payment, savings and interest saved after a mortgage recast lump-sum payment.",
+    "featured": false
+  },
+  {
+    "name": "S-Corp Reasonable Salary & QBI Tax Savings Calculator",
+    "url": "https://bizowneredge.com/2027-s-corp-reasonable-salary-and-qbi-tax-savings-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free online calculator that compares sole-proprietor tax with S-Corp owner pay, FICA and QBI effects to show true net savings.",
+    "featured": false
+  },
+  {
+    "name": "Salary Calculator",
+    "url": "https://salrycalculeter.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Convert gross hourly, daily, weekly, monthly, or annual pay across eight periods, with optional unpaid holiday and vacation adjustments.",
+    "featured": false
+  },
+  {
+    "name": "FeeRateCalc",
+    "url": "https://feeratecalc.com/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Compare marketplace and payment processor seller fees, net payouts and reverse target-profit pricing across major platforms, free in your browser.",
+    "featured": false
+  },
+  {
+    "name": "Calculatormfb EMI Calculator",
+    "url": "https://calculatormfb.site/emi-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free EMI calculator for Pakistan loans showing monthly instalment, total interest and total payment from loan amount, rate and tenure.",
+    "featured": false
+  },
+  {
+    "name": "CalcLabb Netherlands Tax Calculator",
+    "url": "https://calclabb.com/finance/tax-calculator-netherlands",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Calculate 2026 Dutch employee gross-to-net salary after income tax, national insurance premiums and tax credits, in English or Dutch, free.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1024,6 +1088,22 @@
     "description": "Summarize YouTube videos for free in your browser, no signup needed to get a quick overview.",
     "category": "AI Tools",
     "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "NameCraft",
+    "url": "https://yjun-namecraft.pages.dev/",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "AI naming studio that suggests ten names with meanings, style presets and YouTube, GitHub and .com availability links.",
+    "featured": false
+  },
+  {
+    "name": "SelfieForge",
+    "url": "https://selfieforge.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Generate AI professional headshots and profile pictures from one selfie, with three free daily watermarked previews and optional one-time HD packs.",
     "featured": false
   },
   {
@@ -1268,6 +1348,14 @@
     "url": "https://kitbly.com/plagiarism-checker"
   },
   {
+    "name": "FontFable",
+    "url": "https://fontfable.com/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Turns typed text into 32 copyable Unicode styles, including bold, italic, cursive, bubble and gothic, for social bios, captions and usernames.",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -1500,6 +1588,22 @@
     "url": "https://www.toolsofweb.com/tools/file/subtitle-converter"
   },
   {
+    "name": "iLoveDevTool",
+    "url": "https://www.ilovedevtool.com/en-US",
+    "category": "Developer Tools",
+    "pricing": "Freemium",
+    "description": "Developer tools including code playgrounds for Python, PHP, Java, C++ and Go, JSON/XML converters, formatters, text diff and regex testing.",
+    "featured": false
+  },
+  {
+    "name": "WebToolkit Pro",
+    "url": "https://wtkpro.site/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "160 free privacy-first developer tools: formatters, converters, generators and validators running entirely in your browser.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -1653,6 +1757,22 @@
     "name": "PDFHANA",
     "pricing": "Free",
     "url": "https://pdfhana.com/en/"
+  },
+  {
+    "name": "Smart Tools Hub",
+    "url": "https://smart-tools-hub.online",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Browser tools to merge, split, compress, convert and edit PDFs, generate QR codes and barcodes, and convert images without file uploads.",
+    "featured": false
+  },
+  {
+    "name": "GladDoc",
+    "url": "https://gladdoc.com/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free browser tools for PDF, image, QR code and everyday tasks, with no sign-up and files processed on your device.",
+    "featured": false
   },
   {
     "category": "Calculator Tools",
@@ -2097,6 +2217,30 @@
     "url": "https://skillxm.cn/"
   },
   {
+    "name": "Payback 3 Map",
+    "url": "https://payback3map.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free interactive companion map for the mobile game Payback 3, marking gang bases and named locations with a searchable on-device checklist.",
+    "featured": false
+  },
+  {
+    "name": "Zavia CGPA Calculator",
+    "url": "https://zaviamagazine.dev/tools/cgpa",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free CGPA calculator for Pakistani universities with COMSATS, NUST/FAST and HEC grade scales, credit-weighted GPA and a target-CGPA planner. No sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Wheel of Names Spin",
+    "url": "https://wheelofnamespin.com/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Free random name picker wheel for teachers. Add names, spin the wheel and pick a fair winner for class, giveaways and games.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -2447,6 +2591,14 @@
     "description": "Lists checked baggage allowance by fare for 9 Arab airlines, taken from each airline's official page with source link and check date.",
     "category": "Travel Tools",
     "pricing": "Free",
+    "featured": false
+  },
+  {
+    "name": "Flight Map World",
+    "url": "https://flightmapworld.com/map",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Shows nonstop destinations from any airport on an interactive map, with filters for budget, month and flight time.",
     "featured": false
   },
   {
@@ -3387,6 +3539,182 @@
     "url": "https://pizzacalculator.online/"
   },
   {
+    "name": "B2B Estimators",
+    "url": "https://www.b2bestimators.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculators for business costs, break-even, profit margins, shipping, manufacturing, plus student grade and math tools with formulas shown.",
+    "featured": false
+  },
+  {
+    "name": "US Salary Calculator",
+    "url": "https://salarycalculatorus.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert US salary to hourly, daily, weekly, bi-weekly, monthly, and annual pay, with vacation and holiday adjustments included.",
+    "featured": false
+  },
+  {
+    "name": "Measure Buy Build",
+    "url": "https://measurebuybuild.pages.dev/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free home project calculators for paint, wallpaper, drywall, flooring, tile and insulation, with real package sizes, cost and printable shopping lists.",
+    "featured": false
+  },
+  {
+    "name": "AgeFable",
+    "url": "https://agefable.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Calculates exact age in years, months and days, with birthday countdown, age difference, birth year, Korean age and dog age tools.",
+    "featured": false
+  },
+  {
+    "name": "Carrier Toolkit",
+    "url": "https://carrierguaridan.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free freight calculators for trucking companies and owner-operators, covering detention, cost per mile, IFTA, per diem and broker checks.",
+    "featured": false
+  },
+  {
+    "name": "Calculator2.net",
+    "url": "https://calculator2.net/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free client-side calculators and unit converters for mortgages, loan EMIs, compound interest, BMI, calories, percentages and everyday conversions.",
+    "featured": false
+  },
+  {
+    "name": "RCB Software Website Cost Calculator",
+    "url": "https://www.rcbsoftware.com/tools/website-cost-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare two website quotes side by side in USD to see first-year, ongoing annual, and three-year costs directly in your browser without signup.",
+    "featured": false
+  },
+  {
+    "name": "CalculatorPercentChange.com",
+    "url": "https://calculatorpercentchange.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free percentage change calculator with step-by-step formula and related percentage calculators for users in the USA.",
+    "featured": false
+  },
+  {
+    "name": "EzResell",
+    "url": "https://ezresell.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free fee and profit calculators for resellers selling on eBay, Poshmark, Etsy, Mercari, Depop, Vinted and Whatnot, without sign-up.",
+    "featured": false
+  },
+  {
+    "name": "SipCalcs",
+    "url": "https://sipcalcs.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free Starbucks calorie and nutrition calculator for over 200 menu items; customize milk, syrups and toppings, compare drinks, total an order.",
+    "featured": false
+  },
+  {
+    "name": "EU Car Import Tax Calculator",
+    "url": "https://carspecedge.com/calculators/eu-car-import-tax-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculator that estimates the landed cost of importing a used car within the EU, including destination VAT, transport, registration and inspection fees.",
+    "featured": false
+  },
+  {
+    "name": "Car Depreciation Calculator",
+    "url": "https://carspecedge.com/calculators/car-depreciation-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculator that projects a car's 15-year depreciation curve, resale value, total value lost and cost per mile or kilometre.",
+    "featured": false
+  },
+  {
+    "name": "Fuel Cost Calculator",
+    "url": "https://carspecedge.com/calculators/fuel-cost-comparison-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculator that compares annual gasoline, diesel, LPG and electricity costs from mileage, prices and vehicle economy.",
+    "featured": false
+  },
+  {
+    "name": "CarSpecEdge All-Fuel Ownership Cost Calculator",
+    "url": "https://carspecedge.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare five-year ownership costs for any two fuels or powertrains, including purchase price, resale, insurance, maintenance, fuel and charging.",
+    "featured": false
+  },
+  {
+    "name": "Water Heater Cost Calculator",
+    "url": "https://homecostedge.com/water-heater-replacement-cost-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculator that estimates installed water heater replacement cost by type, tank size, upgrades, permit and location.",
+    "featured": false
+  },
+  {
+    "name": "TurnSeal AirCover & VRBO Damage Reimbursement Calculator",
+    "url": "https://turnseal.newideas.cc/tools/aircover-reimbursement-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "description": "Browser-local short-term rental damage calculator for Airbnb AirCover, VRBO, and Booking.com: computes depreciated item values, flags flat-fine risks, and drafts Resolution Center text.",
+    "featured": false
+  },
+  {
+    "name": "Heat Pump Break-Even Calculator",
+    "url": "https://homecostedge.com/winter-heating-cost-and-heat-pump-breakeven-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculator that compares annual heating costs for a heat pump versus a furnace and finds the simple payback period.",
+    "featured": false
+  },
+  {
+    "name": "Attic Insulation Cost Calculator",
+    "url": "https://homecostedge.com/attic-insulation-cost-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free online calculator that estimates attic insulation cost, annual energy savings and payback time from area, material and air sealing.",
+    "featured": false
+  },
+  {
+    "name": "Aana to Gram Converter",
+    "url": "https://apnatools.co.in/aana-to-gram-converter/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert gold aana, bhori and pavan to grams with a Hindi table. Free, instant, no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "TradeConvert",
+    "url": "https://tradeconvert.pro/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free trade calculators and unit converters for torque, pressure, lumber, conduit fill and more, with worked answers.",
+    "featured": false
+  },
+  {
+    "name": "Drunken Goddess Reflux Calculator",
+    "url": "https://drunkengoddessrefluxcalculator.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Compare three bottle choices, check card requirements and see whether a Drunken Goddess Reflux turn ends in Overkill.",
+    "featured": false
+  },
+  {
+    "name": "Vendor Arrival Calculator",
+    "url": "https://willowform.willowform-support.workers.dev/vendor-arrival-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Works backwards from event start, setup, travel and buffer times to show event vendors when to leave and arrive.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -3688,6 +4016,38 @@
     "url": "https://craftedworkspaceai.com/free-google-review-qr-code"
   },
   {
+    "name": "All Saver Pro",
+    "url": "https://allsaverpro.com/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Downloads TikTok videos without watermark, Pinterest images and boards, and Facebook videos and Reels from a pasted link, with no login.",
+    "featured": false
+  },
+  {
+    "name": "HookLab",
+    "url": "https://yjun-hooklab.pages.dev/",
+    "category": "Social Media Tools",
+    "pricing": "Freemium",
+    "description": "Writes five 3-second opening hooks and a second-by-second Shorts script from one topic, with a retention score.",
+    "featured": false
+  },
+  {
+    "name": "Nestvedia",
+    "url": "https://nestvedia.com/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Free browser video tools to save public videos you own, grab thumbnails, convert MP4 to MP3 and crop clips, no signup.",
+    "featured": false
+  },
+  {
+    "name": "YouTube Subscriber Count",
+    "url": "https://scrapingrabbit.com/free-tools/youtube-subscriber-count",
+    "category": "Social Media Tools",
+    "pricing": "Freemium",
+    "description": "Shows the subscriber count, video count and total views of a public YouTube channel from its name, handle or link, without signup.",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -3808,6 +4168,14 @@
     "name": "Free Website Analyzer",
     "pricing": "Free",
     "url": "https://craftedworkspaceai.com/website-analyzer"
+  },
+  {
+    "name": "Local SEO ROI Calculator",
+    "url": "https://ailocalseoexpert.com/free-seo-tools/local-seo-roi-calculator/",
+    "category": "SEO Tools",
+    "pricing": "Free",
+    "description": "Estimates a local SEO payback month and twelve-month result from your own cost, lead, close rate and customer value figures.",
+    "featured": false
   },
   {
     "category": "Audio Tools",
@@ -4042,6 +4410,22 @@
     "url": "https://trencada.com/tools/"
   },
   {
+    "name": "Kadben",
+    "url": "https://kadben.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free browser tools for PDF, image, audio and video files plus calculators; files are processed in the browser, no sign-up or watermark.",
+    "featured": false
+  },
+  {
+    "name": "SkinRotation",
+    "url": "https://skinrotation.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Track Fortnite Item Shop rotations, cosmetic prices, past appearances and skin return intervals in English, German and Spanish without signing in.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
@@ -4184,6 +4568,46 @@
     "name": "Get Grid Maker",
     "pricing": "Free",
     "url": "https://getgridmaker.com/"
+  },
+  {
+    "name": "ImageBranch",
+    "url": "https://imagebranch.com/",
+    "category": "Image Tools",
+    "pricing": "Freemium",
+    "description": "Turn your character into a matching emote pack, plus free browser tools to resize and animate emotes for Twitch, Kick, YouTube and Discord.",
+    "featured": false
+  },
+  {
+    "name": "PicNori",
+    "url": "https://picnori.app/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Free browser-based image tools to compress, convert, resize, crop passport photos, make PDFs, and redact images without uploading.",
+    "featured": false
+  },
+  {
+    "name": "Work Timestamp",
+    "url": "https://worktimestamp.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Add a date, time, location and note to a photo in your browser, then download a JPEG without uploading the original.",
+    "featured": false
+  },
+  {
+    "name": "Signature Generator by ToolsOfWeb",
+    "url": "https://www.toolsofweb.com/tools/image/signature-generator",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Draw, type in handwriting styles, or clean up a photo to create a signature image with transparent PNG or SVG export, no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Picslimly",
+    "url": "https://picslimly.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress JPEG, PNG, WebP and SVG images in your browser, reduce to a target size, batch-download as ZIP, with zero server uploads.",
+    "featured": false
   },
   {
     "category": "Pets / Animal Care",
