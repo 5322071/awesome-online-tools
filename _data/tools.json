@@ -40,6 +40,22 @@
     "url": "https://www.getnetworkhaven.com"
   },
   {
+    "name": "remby Phone Test",
+    "url": "https://remby.by/proverka-telefona/",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "description": "Checks a used phone in the browser: touchscreen, dead pixels, speakers, microphone, cameras, vibration and charging. Interface in Russian, no signup or installation.",
+    "featured": false
+  },
+  {
+    "name": "Nexus Shell SSH Tunnel Command Builder",
+    "url": "https://nexusshell.app/en/tools/ssh-tunnel-command-builder/",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "description": "Build an SSH local forwarding command and check client connection settings for PostgreSQL, MySQL, Redis or a web service.",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
@@ -1011,6 +1027,54 @@
     "featured": false
   },
   {
+    "name": "Calculatormfb Salary Tax Calculator",
+    "url": "https://calculatormfb.site/salary-tax-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free Pakistan salary tax calculator for FY 2026-27 showing monthly and annual income tax, take-home pay and effective tax rate instantly.",
+    "featured": false
+  },
+  {
+    "name": "Calculatormfb Zakat Calculator",
+    "url": "https://calculatormfb.site/zakat-calculator/",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free zakat calculator for cash, gold, silver and savings using the current nisab threshold, showing exactly how much zakat is due.",
+    "featured": false
+  },
+  {
+    "name": "UAE Gratuity Calculator",
+    "url": "https://freewebtools-hub.blogspot.com/2026/12/uae-gratuity-calculator.html",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Estimate UAE end-of-service gratuity from basic salary and years of service, with formula and worked example. Free, no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "UAE VAT Calculator",
+    "url": "https://freewebtools-hub.blogspot.com/2026/12/uae-vat-calculator.html",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Add or remove 5% UAE VAT instantly with formula and worked example. Free, no sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Sidechair Pine Editor",
+    "url": "https://sidechair.trading/pine",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "description": "Write Pine Script strategies in the browser, backtest them on market data and read the strategy report.",
+    "featured": false
+  },
+  {
+    "name": "StmtCheck QuickBooks .QBO Error OL-222 Validator & Fixer",
+    "url": "https://stmtcheck.newideas.cc/tools/qbo-ol-222-validator",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "description": "Free 100% browser-local tool that diagnoses and auto-fixes QuickBooks .QBO Error OL-222 import failures (bank IDs, unescaped symbols, duplicate IDs) with zero uploads.",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
@@ -1104,6 +1168,38 @@
     "category": "AI Tools",
     "pricing": "Freemium",
     "description": "Generate AI professional headshots and profile pictures from one selfie, with three free daily watermarked previews and optional one-time HD packs.",
+    "featured": false
+  },
+  {
+    "name": "AllAITools.app",
+    "url": "https://allaitools.app/",
+    "category": "AI Tools",
+    "pricing": "Free",
+    "description": "Browse curated AI tools across categories, compare pricing tiers side by side, and export custom browser-local AI stacks to Markdown.",
+    "featured": false
+  },
+  {
+    "name": "AI Image to Image Generator",
+    "url": "https://imgtoimg-ai.net/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "Image to image AI generator that redraws an uploaded photo from your description while keeping the subject intact, with two free edits daily.",
+    "featured": false
+  },
+  {
+    "name": "AI Meme Generator",
+    "url": "https://aimemely.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "AI meme generator that turns a photo or idea into a captioned meme or short video, with free daily photo memes.",
+    "featured": false
+  },
+  {
+    "name": "Translator Max",
+    "url": "https://translatormax.com/",
+    "category": "AI Tools",
+    "pricing": "Freemium",
+    "description": "AI translator for 65+ languages with tone control, voice playback and layout-preserving PDF, Markdown and TXT file translation.",
     "featured": false
   },
   {
@@ -1356,6 +1452,22 @@
     "featured": false
   },
   {
+    "name": "MyHeadcanonGenerator",
+    "url": "https://myheadcanongenerator.com/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Free headcanon generator that creates three character ideas per click, with tone and category controls for writers, roleplayers, and fandom fans.",
+    "featured": false
+  },
+  {
+    "name": "Schriftensgenerator",
+    "url": "https://schriftensgenerator.de/",
+    "category": "Writing Tools",
+    "pricing": "Free",
+    "description": "Free German Unicode font generator: type text, pick a style, and copy cool fonts for Instagram, TikTok, WhatsApp and Discord.",
+    "featured": false
+  },
+  {
     "category": "Education Tools",
     "description": "Free random space object generator with 79 celestial profiles, daily puzzle, spin wheel and weight calculator. No signup required.",
     "featured": false,
@@ -1604,6 +1716,38 @@
     "featured": false
   },
   {
+    "name": "QRCodeGenerator.dev",
+    "url": "https://qrcodegenerator.dev/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Free browser-based QR code generator for URLs, Wi-Fi, vCards, and plain text with custom styling and instant SVG or PNG export without sign-up.",
+    "featured": false
+  },
+  {
+    "name": "Laogui Tools",
+    "url": "https://www.laogui.site/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "160+ client-side developer, PDF, image, and hardware utilities running locally in the browser with WebAssembly engines and offline PWA support.",
+    "featured": false
+  },
+  {
+    "name": "TappyTest Gamepad Tester",
+    "url": "https://tappytest.com/gamepad-tester/",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Test controller buttons, triggers and vibration in the browser, measure stick drift and circularity, and get a recommended deadzone for each stick.",
+    "featured": false
+  },
+  {
+    "name": "Keyboard Tester by ToolsOfWeb",
+    "url": "https://www.toolsofweb.com/tools/dev/keyboard-tester",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Test every key on Full/TKL/75%/60%/ISO/Mac layouts; finds dead/stuck keys, chatter, rollover, repeat timing, CSV/TXT export. Free, no signup, client-side; nothing uploaded.",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
@@ -1772,6 +1916,70 @@
     "category": "PDF Tools",
     "pricing": "Free",
     "description": "Free browser tools for PDF, image, QR code and everyday tasks, with no sign-up and files processed on your device.",
+    "featured": false
+  },
+  {
+    "name": "CompressPDF.dev",
+    "url": "https://compresspdf.dev/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free browser-based PDF compressor that reduces PDF file sizes locally on your device with no uploads, watermarks, or account signup required.",
+    "featured": false
+  },
+  {
+    "name": "PDFEditor.dev",
+    "url": "https://pdfeditor.dev/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free browser-based PDF editor to annotate, merge, split, rotate, and modify PDF pages locally on your device with no uploads or signup required.",
+    "featured": false
+  },
+  {
+    "name": "Check If a PDF Was Edited",
+    "url": "https://miroriva.com/check-if-pdf-was-edited/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Free browser tool that inspects PDF metadata and edit clues locally, showing evidence and limits without uploading your file or signup.",
+    "featured": false
+  },
+  {
+    "name": "Rowpenny",
+    "url": "https://rowpenny.com",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Convert PDF bank statements to Excel or CSV in your browser and check transactions against the running balance.",
+    "featured": false
+  },
+  {
+    "name": "Toolesh PDF Merger",
+    "url": "https://toolesh.com/pdf-merger/",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Merge multiple PDFs in your browser, reorder files, set an output name and download free without signup or uploading files.",
+    "featured": false
+  },
+  {
+    "name": "TrimGuard KDP",
+    "url": "https://trimguard.deepfundai.com/",
+    "category": "PDF Tools",
+    "pricing": "Freemium",
+    "description": "Local browser PDF preflight and lossless Form XObject bleed fixer for paperback interiors, with free full-book inspection and 5-page repaired export.",
+    "featured": false
+  },
+  {
+    "name": "Toolsy Hub Merge PDF",
+    "url": "https://www.toolsy-hub.com/tools/merge-pdf",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Combine PDF files and JPG or PNG photos into one PDF in your browser, reorder and rotate them, with no upload.",
+    "featured": false
+  },
+  {
+    "name": "PDF Smart Kit - Remove Blank Pages",
+    "url": "https://pdfsmartkit.org/remove-blank-pages",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "description": "Detect and remove blank pages from PDFs in your browser without uploading files or creating an account.",
     "featured": false
   },
   {
@@ -2241,6 +2449,22 @@
     "featured": false
   },
   {
+    "name": "GradeCalculator.top",
+    "url": "https://gradecalculator.top/",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Calculate weighted course grades, final exam targets, curved scores, EZ grader charts, and university GPAs in real time with zero server uploads.",
+    "featured": false
+  },
+  {
+    "name": "Speaking Speed Test (WPM) by English Flow",
+    "url": "https://englishflowofficial.github.io/tools/speaking-speed-test-wpm.html",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Speak in your browser and see your live words-per-minute against a 120-150 WPM benchmark. Free, no sign-up.",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
@@ -2602,6 +2826,14 @@
     "featured": false
   },
   {
+    "name": "Sea Distance Calculator",
+    "url": "https://seadistancecalculator.com/",
+    "category": "Travel Tools",
+    "pricing": "Free",
+    "description": "Calculate nautical miles between ports and estimate voyage duration and arrival time using a departure date and vessel speed.",
+    "featured": false
+  },
+  {
     "category": "Design Tools",
     "description": "Open-source browser-based 2D and 3D floor plan CAD studio with DXF import, sketch tracing, material takeoff, and PDF, DXF, OBJ, and STL export.",
     "featured": false,
@@ -2616,6 +2848,14 @@
     "name": "Short-Form Safe Zone Checker",
     "pricing": "Free",
     "url": "https://trytoolz.com/short-form-safe-zone-checker/"
+  },
+  {
+    "name": "KaomojiCopy",
+    "url": "https://kaomojicopy.org/",
+    "category": "Design Tools",
+    "pricing": "Free",
+    "description": "Copy kaomoji, Unicode symbols and invisible blank characters in one tap, or compose custom faces with a symmetry maker, without signup.",
+    "featured": false
   },
   {
     "category": "Calculator Tools",
@@ -3715,6 +3955,86 @@
     "featured": false
   },
   {
+    "name": "TradeCalcly",
+    "url": "https://tradecalcly.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free HVAC and plumbing calculators showing formulas, assumptions, named sources, installed-cost guides and sizing guidance for homeowners and trades.",
+    "featured": false
+  },
+  {
+    "name": "HomeSizeLab Tools",
+    "url": "https://homesizelab.com/tools/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Thirteen free home-sizing calculators for TV viewing distance, rug size, dining room layout, ceiling fans, chandeliers and furniture fit, no signup required.",
+    "featured": false
+  },
+  {
+    "name": "BMICalculation.dev",
+    "url": "https://bmicalculation.dev/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free adult Body Mass Index calculator supporting metric and imperial units with official WHO and CDC healthy weight range classifications.",
+    "featured": false
+  },
+  {
+    "name": "Calculatormfb Date Calculator",
+    "url": "https://calculatormfb.site/date-calculator/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free date calculator that adds or subtracts days, weeks and months from any date and shows the exact resulting day and date.",
+    "featured": false
+  },
+  {
+    "name": "Route on Road Tools",
+    "url": "https://tools-2ym.pages.dev/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Fifty-plus free Arabic tools for salaries, zakat, Hijri dates, image compression, PDF, QR codes and printable school worksheets. No signup; everything runs in the browser.",
+    "featured": false
+  },
+  {
+    "name": "SmartChoiceLinks",
+    "url": "https://www.smartchoicelinks.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free browser-based calculators, planners and utilities, including gaming tools, AI prompt helpers and Spanish-language resources with no sign-up required.",
+    "featured": false
+  },
+  {
+    "name": "Crane Tonnage & Boom Reach Estimator",
+    "url": "https://cranerentalaugusta.com/crane-tonnage-estimator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free browser-based crane tonnage, boom length, and site-access estimator for planning construction, HVAC, steel, and heavy lifts.",
+    "featured": false
+  },
+  {
+    "name": "DIYMathPro",
+    "url": "https://diymathpro.com",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free DIY and home improvement calculators for materials, costs and measurements. Measure twice, cut once with 33 calculators.",
+    "featured": false
+  },
+  {
+    "name": "QuickSumHub",
+    "url": "https://quicksumhub.com/",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "121 free online calculators for construction, finance, education, health, business, math, conversions and more, with instant results, formulas and worked examples.",
+    "featured": false
+  },
+  {
+    "name": "Life Path Number Calculator",
+    "url": "https://numerologycalculator.site/numerology/life-path-number-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free life path number calculator showing every reduction step, keeping master numbers 11, 22 and 33, with a worked example and no sign-up.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -4048,6 +4368,46 @@
     "featured": false
   },
   {
+    "name": "ProfileViewer.app",
+    "url": "https://profileviewer.app/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Look up a public Instagram profile by username and view bio, follower counts, recent posts, Stories and Highlights without logging in.",
+    "featured": false
+  },
+  {
+    "name": "Instagram Username Generator",
+    "url": "https://toolsbazaar.netlify.app/tools/instagram-username-generator/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Generate unique Instagram username ideas instantly in your browser, free with no signup needed.",
+    "featured": false
+  },
+  {
+    "name": "ChatFalso",
+    "url": "https://www.chatfalso.com/en",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Create fictional WhatsApp, iMessage, Instagram and Discord conversations in the browser and export group chats as PNG images or videos.",
+    "featured": false
+  },
+  {
+    "name": "Instagram Video Downloader",
+    "url": "https://cleanvideosaver.com/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Download public Instagram Reels, feed videos and stories as clean MP4 files without a watermark, no login required.",
+    "featured": false
+  },
+  {
+    "name": "RepostView",
+    "url": "https://repostview.com/",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Browse available public TikTok reposts by username or profile URL, identify original creators and open their posts on TikTok.",
+    "featured": false
+  },
+  {
     "number": 240,
     "name": "Internal Link Opportunity Finder",
     "url": "https://trytoolz.com/internal-link-opportunity-finder/",
@@ -4258,6 +4618,14 @@
     "featured": false
   },
   {
+    "name": "SoundboardTap",
+    "url": "https://soundboardtap.com/",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "description": "Play browser-synthesized Web Audio soundboard presets, customize a pad board, and export WAV clips locally without installing anything.",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
@@ -4423,6 +4791,38 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "description": "Track Fortnite Item Shop rotations, cosmetic prices, past appearances and skin return intervals in English, German and Spanish without signing in.",
+    "featured": false
+  },
+  {
+    "name": "FreeResumeBuilder.dev",
+    "url": "https://freeresumebuilder.dev/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free browser-based ATS-friendly resume builder with instant clean PDF export, local storage privacy, and zero account signup or paywall required.",
+    "featured": false
+  },
+  {
+    "name": "Printable Monthly Calendar",
+    "url": "https://calendarprintable.org/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Printable monthly calendar generator with a month grid and holidays, ready to download and print without signup.",
+    "featured": false
+  },
+  {
+    "name": "SpinWheelSocial",
+    "url": "https://spinwheelsocial.com/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Spin a 3D random picker wheel using Web Crypto rejection sampling, weighted entries, classroom projector mode, OBS transparency, and SHA-256 draw receipts.",
+    "featured": false
+  },
+  {
+    "name": "RandomMovie",
+    "url": "https://randommovie.app/",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "description": "Free no-login random movie and TV picker with genre, runtime and streaming filters, a 17,015-title catalog and daily movie quiz.",
     "featured": false
   },
   {
@@ -4610,11 +5010,35 @@
     "featured": false
   },
   {
+    "name": "Zyno Image Compressor",
+    "url": "https://zynotools.com/image-compressor/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Compress JPG and PNG images to an exact KB size or smaller quality preset in your browser, with no sign-up or upload.",
+    "featured": false
+  },
+  {
+    "name": "ImgTailor",
+    "url": "https://imgtailor.com/",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "Free online image tools to convert, compress, resize and remove backgrounds from JPG, PNG and WebP images without sign-up.",
+    "featured": false
+  },
+  {
     "category": "Pets / Animal Care",
     "description": "Check whether foods, houseplants, essential oils and household products are safe or toxic for cats.",
     "featured": false,
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "name": "Pet OrangeStars",
+    "url": "https://pet.leaforangestars.com/",
+    "category": "Pets / Animal Care",
+    "pricing": "Free",
+    "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
+    "featured": false
   }
 ]
